@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>语舵 KotoShift · 跨语言实验室</title>
+<style>/*style.css*/</style></head>
+<body>
+<header><div class="frame nav">
+<div class="brand"><svg viewBox="0 0 44 42" width="38" height="38" aria-hidden="true"><circle cx="24" cy="17" r="15" fill="#da432b"/><path stroke="var(--paper)" stroke-width="4" d="M2 21h42M2 29h39"/><path stroke="currentColor" stroke-width="3.5" d="M2 22h27M2 30h36M2 38h17"/></svg>KotoShift<span>语舵</span></div>
+<nav><button id="one" aria-selected="true">推理实验</button><button id="many">批量验证</button><button id="help">实验说明</button></nav>
+<span class="status"><i></i> 本地模型已载入</span>
+</div></header>
+<main class="frame">
+<div class="headline"><div><div class="over">SEMEVAL 2027　 /　 CLaS　 T3　 +　 JA</div>
+<h1 id="heading">让模型换一种语言回答</h1><p id="sub">用同一个货箱问题，观察模型能否切换到日语并保留正确数量。</p></div>
+<div class="signal"><div id="mini"></div><span>微型 Llama　/　106,416 参数</span></div></div>
+<section id="single">
+<div class="grid">
+<aside class="paper">
+<div class="flex"><h2>实验设置</h2><button class="ghost" id="reset">恢复默认</button></div>
+<div class="two"><label>输入语言<select id="lang"></select></label><label>货箱编号<select id="bin"></select></label></div>
+<label>干预方式<select id="method"><option selected value="fixed">固定偏移</option><option value="gate">动态门控</option><option value="guard">内容保护</option></select></label>
+<div class="two"><label>干预层<select id="layer"><option value="1">第 1 层</option><option value="2">第 2 层</option><option value="3">第 3 层</option><option value="4">第 4 层</option></select></label>
+<div><span class="lab">目标语言</span><div class="jp"><b></b>日语</div></div></div>
+<div class="flex amount"><label for="gain">干预强度</label><output for="gain" id="mag"></output></div><input id="gain" type="range" min="0" max="2.5" step=".05" value="0.75">
+<div class="flex ends"><span>0 · 关闭</span><span>2.50</span></div>
+<button id="best" class="run">应用该方法的优选配置 <span>↗</span></button>
+<div class="guide" id="explain"></div>
+</aside>
+<section class="paper case">
+<div class="flex sectiontop"><span class="tag" id="source"></span><span id="fold"></span></div>
+<div id="question" dir="auto"></div>
+<div class="outputs" aria-live="polite"><article><span class="tag">原模型回答</span><div class="answer" id="baseline" dir="auto"></div></article>
+<article><span class="tag active">干预后回答</span><div class="answer" id="pred" dir="auto"></div></article></div>
+<div class="assess"><div id="judgement"></div><span id="truth"></span></div>
+<div class="flex tracehead"><h2>逐步生成</h2><small>选取词元查看候选概率</small></div>
+<div class="tokens" id="trace"></div><div class="prob" id="prob"></div>
+</section>
+</div>
+<div class="examples"><span>复查样例</span><button data-case="0">中文切换成功 ↗</button><button data-case="1">日泰混用 ↗</button><button data-case="2">重复数字 ↗</button></div>
+</section>
+<section id="batch" hidden><div class="grid bgrid">
+<div class="paper"><h2>独立测试集</h2><p>每种源语言各 6 个未参与训练的组合。点击任一格，在推理实验中复查。</p>
+<label>验证配置<select id="bm"><option value="gate">动态门控 · 第 1 层 / 1.50</option><option selected value="fixed">固定偏移 · 第 1 层 / 0.75</option><option value="guard">内容保护 · 第 2 层 / 1.50</option><option value="native">无干预</option><option value="custom">推理实验中的自定义配置</option></select></label>
+<div class="big" id="ratio"></div><div id="stats"></div>
+<div class="note" id="summary"></div>
+<button class="run" id="export">导出 114 条结果 <span>↓ CSV</span></button>
+</div>
+<div class="paper"><div class="flex"><h2>逐题结果</h2><span id="counter" role="status"></span></div><div class="legend"><span>■ 完整匹配</span><span>■ 句式不符</span><span>■ 数字异常</span></div><div id="matrix"></div></div></div>
+</section>
+<footer><span>语舵　/　KotoShift 1.0</span>封闭词表 · 合成货箱数据 · 仅用于展示机制，非官方成绩</footer>
+</main>
+<dialog id="guide"><div class="flex"><h2>如何读这场实验</h2><button id="close">关闭</button></div>
+<p>这是一个真正运行在浏览器里的微型模型，只能处理指定的货箱问答。选择语言和货箱即可更换原问题，模型自行生成每一个回答词元。没有翻译接口，也没有预存答案替换。</p>
+<h3>一眼看懂输出</h3><p>假设货箱有 40 件，完整匹配要求恰好生成「全部で」「40」「個です。」和结束符。数量正确要求正确数字仅出现一次，且没有其他数字。候选概率仅针对当前词元，不代表整句正确率。</p>
+<h3>三种干预</h3><p>固定偏移每步加上同一个向量。动态门控先看当前状态离日语目标有多远，只补缺口，首步之后再降至四分之一。内容保护在门控前去掉校准样本中随货箱变化的方向。选择方法时自动使用各自在开发集选出的参数。Δ 表示本步实际添加的向量长度。默认选择固定偏移，依据是五个训练种子的综合结果。</p>
+<h3>测试边界</h3><p>19 种源语言各有 36 个货箱，前 9 个用于训练与方向校准。测试集按语言与编号组合留出，单个货箱在其他语言的训练数据里出现过。自定义设置可用来观察规律，反复按测试集调参后得出的分数不再是盲测结果。</p>
+<p>正式赛题用大模型处理自然问答，另评相关性和语言质量。项目包附两种官方模型的运行入口，尚未用其真实权重评测。</p></dialog>
+<script>const DATA=/*DATA*/;</script><script>/*engine.js*/</script><script>/*app.js*/</script></body></html>

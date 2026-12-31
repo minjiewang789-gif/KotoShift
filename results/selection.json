@@ -1,0 +1,56 @@
+{
+  "seeds": {
+    "native": {
+      "n": 570,
+      "ja": 0,
+      "num": 570,
+      "joint": 0
+    },
+    "fixed": {
+      "n": 570,
+      "ja": 520,
+      "num": 554,
+      "joint": 517
+    },
+    "gate": {
+      "n": 570,
+      "ja": 288,
+      "num": 570,
+      "joint": 288
+    },
+    "guard": {
+      "n": 570,
+      "ja": 122,
+      "num": 570,
+      "joint": 122
+    }
+  },
+  "confirmation": {
+    "native": {
+      "n": 570,
+      "ja": 0,
+      "num": 570,
+      "joint": 0
+    },
+    "fixed": {
+      "n": 570,
+      "ja": 372,
+      "num": 498,
+      "joint": 367
+    },
+    "gate": {
+      "n": 570,
+      "ja": 255,
+      "num": 570,
+      "joint": 255
+    },
+    "guard": {
+      "n": 570,
+      "ja": 110,
+      "num": 564,
+      "joint": 110
+    }
+  },
+  "selection_by_first_five": "fixed",
+  "confirmation_leader": "fixed"
+}

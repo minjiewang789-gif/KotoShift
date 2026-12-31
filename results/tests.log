@@ -1,0 +1,12 @@
+test_cleanup (test_system.Checks.test_cleanup) ... ok
+test_cohere2 (test_system.Checks.test_cohere2) ... ok
+test_gate (test_system.Checks.test_gate) ... ok
+test_llama (test_system.Checks.test_llama) ... ok
+test_protection (test_system.Checks.test_protection) ... ok
+test_raw (test_system.Checks.test_raw) ... ok
+test_split (test_system.Checks.test_split) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.306s
+
+OK

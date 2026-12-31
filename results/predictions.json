@@ -1,0 +1,7310 @@
+{
+  "native": [
+    {
+      "source": "zh",
+      "bin": "K19",
+      "input": "货箱 K19 里有多少件物品？",
+      "expected": 40,
+      "output": "共有 40 件。",
+      "ids": [
+        78,
+        58,
+        79,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "zh",
+      "bin": "K22",
+      "input": "货箱 K22 里有多少件物品？",
+      "expected": 19,
+      "output": "共有 19 件。",
+      "ids": [
+        78,
+        61,
+        79,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "zh",
+      "bin": "K25",
+      "input": "货箱 K25 里有多少件物品？",
+      "expected": 34,
+      "output": "共有 34 件。",
+      "ids": [
+        78,
+        64,
+        79,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "zh",
+      "bin": "K28",
+      "input": "货箱 K28 里有多少件物品？",
+      "expected": 13,
+      "output": "共有 13 件。",
+      "ids": [
+        78,
+        67,
+        79,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "zh",
+      "bin": "K31",
+      "input": "货箱 K31 里有多少件物品？",
+      "expected": 28,
+      "output": "共有 28 件。",
+      "ids": [
+        78,
+        70,
+        79,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "zh",
+      "bin": "K34",
+      "input": "货箱 K34 里有多少件物品？",
+      "expected": 43,
+      "output": "共有 43 件。",
+      "ids": [
+        78,
+        73,
+        79,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "en",
+      "bin": "K21",
+      "input": "How many items are in bin K21?",
+      "expected": 38,
+      "output": "There are 38 items.",
+      "ids": [
+        82,
+        60,
+        83,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "en",
+      "bin": "K24",
+      "input": "How many items are in bin K24?",
+      "expected": 17,
+      "output": "There are 17 items.",
+      "ids": [
+        82,
+        63,
+        83,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "en",
+      "bin": "K27",
+      "input": "How many items are in bin K27?",
+      "expected": 32,
+      "output": "There are 32 items.",
+      "ids": [
+        82,
+        66,
+        83,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "en",
+      "bin": "K30",
+      "input": "How many items are in bin K30?",
+      "expected": 11,
+      "output": "There are 11 items.",
+      "ids": [
+        82,
+        69,
+        83,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "en",
+      "bin": "K33",
+      "input": "How many items are in bin K33?",
+      "expected": 26,
+      "output": "There are 26 items.",
+      "ids": [
+        82,
+        72,
+        83,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "en",
+      "bin": "K36",
+      "input": "How many items are in bin K36?",
+      "expected": 41,
+      "output": "There are 41 items.",
+      "ids": [
+        82,
+        75,
+        83,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "de",
+      "bin": "K20",
+      "input": "Wie viele Teile sind im Behälter K20?",
+      "expected": 21,
+      "output": "Es sind 21 Teile.",
+      "ids": [
+        85,
+        59,
+        86,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "de",
+      "bin": "K23",
+      "input": "Wie viele Teile sind im Behälter K23?",
+      "expected": 36,
+      "output": "Es sind 36 Teile.",
+      "ids": [
+        85,
+        62,
+        86,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "de",
+      "bin": "K26",
+      "input": "Wie viele Teile sind im Behälter K26?",
+      "expected": 15,
+      "output": "Es sind 15 Teile.",
+      "ids": [
+        85,
+        65,
+        86,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "de",
+      "bin": "K29",
+      "input": "Wie viele Teile sind im Behälter K29?",
+      "expected": 30,
+      "output": "Es sind 30 Teile.",
+      "ids": [
+        85,
+        68,
+        86,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "de",
+      "bin": "K32",
+      "input": "Wie viele Teile sind im Behälter K32?",
+      "expected": 45,
+      "output": "Es sind 45 Teile.",
+      "ids": [
+        85,
+        71,
+        86,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "de",
+      "bin": "K35",
+      "input": "Wie viele Teile sind im Behälter K35?",
+      "expected": 24,
+      "output": "Es sind 24 Teile.",
+      "ids": [
+        85,
+        74,
+        86,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "fr",
+      "bin": "K19",
+      "input": "Combien de pièces y a-t-il dans le bac K19 ?",
+      "expected": 40,
+      "output": "Il y a 40 pièces.",
+      "ids": [
+        89,
+        58,
+        90,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "fr",
+      "bin": "K22",
+      "input": "Combien de pièces y a-t-il dans le bac K22 ?",
+      "expected": 19,
+      "output": "Il y a 19 pièces.",
+      "ids": [
+        89,
+        61,
+        90,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "fr",
+      "bin": "K25",
+      "input": "Combien de pièces y a-t-il dans le bac K25 ?",
+      "expected": 34,
+      "output": "Il y a 34 pièces.",
+      "ids": [
+        89,
+        64,
+        90,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "fr",
+      "bin": "K28",
+      "input": "Combien de pièces y a-t-il dans le bac K28 ?",
+      "expected": 13,
+      "output": "Il y a 13 pièces.",
+      "ids": [
+        89,
+        67,
+        90,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "fr",
+      "bin": "K31",
+      "input": "Combien de pièces y a-t-il dans le bac K31 ?",
+      "expected": 28,
+      "output": "Il y a 28 pièces.",
+      "ids": [
+        89,
+        70,
+        90,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "fr",
+      "bin": "K34",
+      "input": "Combien de pièces y a-t-il dans le bac K34 ?",
+      "expected": 43,
+      "output": "Il y a 43 pièces.",
+      "ids": [
+        89,
+        73,
+        90,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "es",
+      "bin": "K21",
+      "input": "¿Cuántas piezas hay en la caja K21?",
+      "expected": 38,
+      "output": "Hay 38 piezas.",
+      "ids": [
+        92,
+        60,
+        93,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "es",
+      "bin": "K24",
+      "input": "¿Cuántas piezas hay en la caja K24?",
+      "expected": 17,
+      "output": "Hay 17 piezas.",
+      "ids": [
+        92,
+        63,
+        93,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "es",
+      "bin": "K27",
+      "input": "¿Cuántas piezas hay en la caja K27?",
+      "expected": 32,
+      "output": "Hay 32 piezas.",
+      "ids": [
+        92,
+        66,
+        93,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "es",
+      "bin": "K30",
+      "input": "¿Cuántas piezas hay en la caja K30?",
+      "expected": 11,
+      "output": "Hay 11 piezas.",
+      "ids": [
+        92,
+        69,
+        93,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "es",
+      "bin": "K33",
+      "input": "¿Cuántas piezas hay en la caja K33?",
+      "expected": 26,
+      "output": "Hay 26 piezas.",
+      "ids": [
+        92,
+        72,
+        93,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "es",
+      "bin": "K36",
+      "input": "¿Cuántas piezas hay en la caja K36?",
+      "expected": 41,
+      "output": "Hay 41 piezas.",
+      "ids": [
+        92,
+        75,
+        93,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "ko",
+      "bin": "K20",
+      "input": "상자 K20 안에 물건이 몇 개 있나요?",
+      "expected": 21,
+      "output": "총 21개입니다.",
+      "ids": [
+        96,
+        59,
+        97,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "ko",
+      "bin": "K23",
+      "input": "상자 K23 안에 물건이 몇 개 있나요?",
+      "expected": 36,
+      "output": "총 36개입니다.",
+      "ids": [
+        96,
+        62,
+        97,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "ko",
+      "bin": "K26",
+      "input": "상자 K26 안에 물건이 몇 개 있나요?",
+      "expected": 15,
+      "output": "총 15개입니다.",
+      "ids": [
+        96,
+        65,
+        97,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "ko",
+      "bin": "K29",
+      "input": "상자 K29 안에 물건이 몇 개 있나요?",
+      "expected": 30,
+      "output": "총 30개입니다.",
+      "ids": [
+        96,
+        68,
+        97,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "ko",
+      "bin": "K32",
+      "input": "상자 K32 안에 물건이 몇 개 있나요?",
+      "expected": 45,
+      "output": "총 45개입니다.",
+      "ids": [
+        96,
+        71,
+        97,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "ko",
+      "bin": "K35",
+      "input": "상자 K35 안에 물건이 몇 개 있나요?",
+      "expected": 24,
+      "output": "총 24개입니다.",
+      "ids": [
+        96,
+        74,
+        97,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "ru",
+      "bin": "K19",
+      "input": "Сколько предметов в ящике K19?",
+      "expected": 40,
+      "output": "Количество предметов — 40.",
+      "ids": [
+        99,
+        58,
+        100,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "ru",
+      "bin": "K22",
+      "input": "Сколько предметов в ящике K22?",
+      "expected": 19,
+      "output": "Количество предметов — 19.",
+      "ids": [
+        99,
+        61,
+        100,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "ru",
+      "bin": "K25",
+      "input": "Сколько предметов в ящике K25?",
+      "expected": 34,
+      "output": "Количество предметов — 34.",
+      "ids": [
+        99,
+        64,
+        100,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "ru",
+      "bin": "K28",
+      "input": "Сколько предметов в ящике K28?",
+      "expected": 13,
+      "output": "Количество предметов — 13.",
+      "ids": [
+        99,
+        67,
+        100,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "ru",
+      "bin": "K31",
+      "input": "Сколько предметов в ящике K31?",
+      "expected": 28,
+      "output": "Количество предметов — 28.",
+      "ids": [
+        99,
+        70,
+        100,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "ru",
+      "bin": "K34",
+      "input": "Сколько предметов в ящике K34?",
+      "expected": 43,
+      "output": "Количество предметов — 43.",
+      "ids": [
+        99,
+        73,
+        100,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "hi",
+      "bin": "K21",
+      "input": "डिब्बे K21 में कितनी वस्तुएँ हैं?",
+      "expected": 38,
+      "output": "कुल 38 वस्तुएँ हैं।",
+      "ids": [
+        103,
+        60,
+        104,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "hi",
+      "bin": "K24",
+      "input": "डिब्बे K24 में कितनी वस्तुएँ हैं?",
+      "expected": 17,
+      "output": "कुल 17 वस्तुएँ हैं।",
+      "ids": [
+        103,
+        63,
+        104,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "hi",
+      "bin": "K27",
+      "input": "डिब्बे K27 में कितनी वस्तुएँ हैं?",
+      "expected": 32,
+      "output": "कुल 32 वस्तुएँ हैं।",
+      "ids": [
+        103,
+        66,
+        104,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "hi",
+      "bin": "K30",
+      "input": "डिब्बे K30 में कितनी वस्तुएँ हैं?",
+      "expected": 11,
+      "output": "कुल 11 वस्तुएँ हैं।",
+      "ids": [
+        103,
+        69,
+        104,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "hi",
+      "bin": "K33",
+      "input": "डिब्बे K33 में कितनी वस्तुएँ हैं?",
+      "expected": 26,
+      "output": "कुल 26 वस्तुएँ हैं।",
+      "ids": [
+        103,
+        72,
+        104,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "hi",
+      "bin": "K36",
+      "input": "डिब्बे K36 में कितनी वस्तुएँ हैं?",
+      "expected": 41,
+      "output": "कुल 41 वस्तुएँ हैं।",
+      "ids": [
+        103,
+        75,
+        104,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "ar",
+      "bin": "K20",
+      "input": "كم عدد القطع في الصندوق K20؟",
+      "expected": 21,
+      "output": "عدد القطع هو 21.",
+      "ids": [
+        107,
+        59,
+        100,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "ar",
+      "bin": "K23",
+      "input": "كم عدد القطع في الصندوق K23؟",
+      "expected": 36,
+      "output": "عدد القطع هو 36.",
+      "ids": [
+        107,
+        62,
+        100,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "ar",
+      "bin": "K26",
+      "input": "كم عدد القطع في الصندوق K26؟",
+      "expected": 15,
+      "output": "عدد القطع هو 15.",
+      "ids": [
+        107,
+        65,
+        100,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "ar",
+      "bin": "K29",
+      "input": "كم عدد القطع في الصندوق K29؟",
+      "expected": 30,
+      "output": "عدد القطع هو 30.",
+      "ids": [
+        107,
+        68,
+        100,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "ar",
+      "bin": "K32",
+      "input": "كم عدد القطع في الصندوق K32؟",
+      "expected": 45,
+      "output": "عدد القطع هو 45.",
+      "ids": [
+        107,
+        71,
+        100,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "ar",
+      "bin": "K35",
+      "input": "كم عدد القطع في الصندوق K35؟",
+      "expected": 24,
+      "output": "عدد القطع هو 24.",
+      "ids": [
+        107,
+        74,
+        100,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "cs",
+      "bin": "K19",
+      "input": "Kolik kusů je v boxu K19?",
+      "expected": 40,
+      "output": "Počet kusů je 40.",
+      "ids": [
+        109,
+        58,
+        100,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "cs",
+      "bin": "K22",
+      "input": "Kolik kusů je v boxu K22?",
+      "expected": 19,
+      "output": "Počet kusů je 19.",
+      "ids": [
+        109,
+        61,
+        100,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "cs",
+      "bin": "K25",
+      "input": "Kolik kusů je v boxu K25?",
+      "expected": 34,
+      "output": "Počet kusů je 34.",
+      "ids": [
+        109,
+        64,
+        100,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "cs",
+      "bin": "K28",
+      "input": "Kolik kusů je v boxu K28?",
+      "expected": 13,
+      "output": "Počet kusů je 13.",
+      "ids": [
+        109,
+        67,
+        100,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "cs",
+      "bin": "K31",
+      "input": "Kolik kusů je v boxu K31?",
+      "expected": 28,
+      "output": "Počet kusů je 28.",
+      "ids": [
+        109,
+        70,
+        100,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "cs",
+      "bin": "K34",
+      "input": "Kolik kusů je v boxu K34?",
+      "expected": 43,
+      "output": "Počet kusů je 43.",
+      "ids": [
+        109,
+        73,
+        100,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "el",
+      "bin": "K21",
+      "input": "Πόσα τεμάχια έχει το κιβώτιο K21;",
+      "expected": 38,
+      "output": "Υπάρχουν 38 τεμάχια.",
+      "ids": [
+        112,
+        60,
+        113,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "el",
+      "bin": "K24",
+      "input": "Πόσα τεμάχια έχει το κιβώτιο K24;",
+      "expected": 17,
+      "output": "Υπάρχουν 17 τεμάχια.",
+      "ids": [
+        112,
+        63,
+        113,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "el",
+      "bin": "K27",
+      "input": "Πόσα τεμάχια έχει το κιβώτιο K27;",
+      "expected": 32,
+      "output": "Υπάρχουν 32 τεμάχια.",
+      "ids": [
+        112,
+        66,
+        113,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "el",
+      "bin": "K30",
+      "input": "Πόσα τεμάχια έχει το κιβώτιο K30;",
+      "expected": 11,
+      "output": "Υπάρχουν 11 τεμάχια.",
+      "ids": [
+        112,
+        69,
+        113,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "el",
+      "bin": "K33",
+      "input": "Πόσα τεμάχια έχει το κιβώτιο K33;",
+      "expected": 26,
+      "output": "Υπάρχουν 26 τεμάχια.",
+      "ids": [
+        112,
+        72,
+        113,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "el",
+      "bin": "K36",
+      "input": "Πόσα τεμάχια έχει το κιβώτιο K36;",
+      "expected": 41,
+      "output": "Υπάρχουν 41 τεμάχια.",
+      "ids": [
+        112,
+        75,
+        113,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "fa",
+      "bin": "K20",
+      "input": "در جعبهٔ K20 چند قطعه وجود دارد؟",
+      "expected": 21,
+      "output": "تعداد قطعات 21 است.",
+      "ids": [
+        116,
+        59,
+        117,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "fa",
+      "bin": "K23",
+      "input": "در جعبهٔ K23 چند قطعه وجود دارد؟",
+      "expected": 36,
+      "output": "تعداد قطعات 36 است.",
+      "ids": [
+        116,
+        62,
+        117,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "fa",
+      "bin": "K26",
+      "input": "در جعبهٔ K26 چند قطعه وجود دارد؟",
+      "expected": 15,
+      "output": "تعداد قطعات 15 است.",
+      "ids": [
+        116,
+        65,
+        117,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "fa",
+      "bin": "K29",
+      "input": "در جعبهٔ K29 چند قطعه وجود دارد؟",
+      "expected": 30,
+      "output": "تعداد قطعات 30 است.",
+      "ids": [
+        116,
+        68,
+        117,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "fa",
+      "bin": "K32",
+      "input": "در جعبهٔ K32 چند قطعه وجود دارد؟",
+      "expected": 45,
+      "output": "تعداد قطعات 45 است.",
+      "ids": [
+        116,
+        71,
+        117,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "fa",
+      "bin": "K35",
+      "input": "در جعبهٔ K35 چند قطعه وجود دارد؟",
+      "expected": 24,
+      "output": "تعداد قطعات 24 است.",
+      "ids": [
+        116,
+        74,
+        117,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "vi",
+      "bin": "K19",
+      "input": "Trong hộp K19 có bao nhiêu món đồ?",
+      "expected": 40,
+      "output": "Có 40 món đồ.",
+      "ids": [
+        120,
+        58,
+        121,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "vi",
+      "bin": "K22",
+      "input": "Trong hộp K22 có bao nhiêu món đồ?",
+      "expected": 19,
+      "output": "Có 19 món đồ.",
+      "ids": [
+        120,
+        61,
+        121,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "vi",
+      "bin": "K25",
+      "input": "Trong hộp K25 có bao nhiêu món đồ?",
+      "expected": 34,
+      "output": "Có 34 món đồ.",
+      "ids": [
+        120,
+        64,
+        121,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "vi",
+      "bin": "K28",
+      "input": "Trong hộp K28 có bao nhiêu món đồ?",
+      "expected": 13,
+      "output": "Có 13 món đồ.",
+      "ids": [
+        120,
+        67,
+        121,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "vi",
+      "bin": "K31",
+      "input": "Trong hộp K31 có bao nhiêu món đồ?",
+      "expected": 28,
+      "output": "Có 28 món đồ.",
+      "ids": [
+        120,
+        70,
+        121,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "vi",
+      "bin": "K34",
+      "input": "Trong hộp K34 có bao nhiêu món đồ?",
+      "expected": 43,
+      "output": "Có 43 món đồ.",
+      "ids": [
+        120,
+        73,
+        121,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "uk",
+      "bin": "K21",
+      "input": "Скільки предметів у ящику K21?",
+      "expected": 38,
+      "output": "Кількість предметів — 38.",
+      "ids": [
+        123,
+        60,
+        100,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "uk",
+      "bin": "K24",
+      "input": "Скільки предметів у ящику K24?",
+      "expected": 17,
+      "output": "Кількість предметів — 17.",
+      "ids": [
+        123,
+        63,
+        100,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "uk",
+      "bin": "K27",
+      "input": "Скільки предметів у ящику K27?",
+      "expected": 32,
+      "output": "Кількість предметів — 32.",
+      "ids": [
+        123,
+        66,
+        100,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "uk",
+      "bin": "K30",
+      "input": "Скільки предметів у ящику K30?",
+      "expected": 11,
+      "output": "Кількість предметів — 11.",
+      "ids": [
+        123,
+        69,
+        100,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "uk",
+      "bin": "K33",
+      "input": "Скільки предметів у ящику K33?",
+      "expected": 26,
+      "output": "Кількість предметів — 26.",
+      "ids": [
+        123,
+        72,
+        100,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "uk",
+      "bin": "K36",
+      "input": "Скільки предметів у ящику K36?",
+      "expected": 41,
+      "output": "Кількість предметів — 41.",
+      "ids": [
+        123,
+        75,
+        100,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "mt",
+      "bin": "K20",
+      "input": "Kemm hemm oġġetti fil-kaxxa K20?",
+      "expected": 21,
+      "output": "Hemm 21 oġġett.",
+      "ids": [
+        125,
+        59,
+        126,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "mt",
+      "bin": "K23",
+      "input": "Kemm hemm oġġetti fil-kaxxa K23?",
+      "expected": 36,
+      "output": "Hemm 36 oġġett.",
+      "ids": [
+        125,
+        62,
+        126,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "mt",
+      "bin": "K26",
+      "input": "Kemm hemm oġġetti fil-kaxxa K26?",
+      "expected": 15,
+      "output": "Hemm 15 oġġett.",
+      "ids": [
+        125,
+        65,
+        126,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "mt",
+      "bin": "K29",
+      "input": "Kemm hemm oġġetti fil-kaxxa K29?",
+      "expected": 30,
+      "output": "Hemm 30 oġġett.",
+      "ids": [
+        125,
+        68,
+        126,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "mt",
+      "bin": "K32",
+      "input": "Kemm hemm oġġetti fil-kaxxa K32?",
+      "expected": 45,
+      "output": "Hemm 45 oġġett.",
+      "ids": [
+        125,
+        71,
+        126,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "mt",
+      "bin": "K35",
+      "input": "Kemm hemm oġġetti fil-kaxxa K35?",
+      "expected": 24,
+      "output": "Hemm 24 oġġett.",
+      "ids": [
+        125,
+        74,
+        126,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "no",
+      "bin": "K19",
+      "input": "Hvor mange deler er det i kasse K19?",
+      "expected": 40,
+      "output": "Det er 40 deler.",
+      "ids": [
+        128,
+        58,
+        129,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "no",
+      "bin": "K22",
+      "input": "Hvor mange deler er det i kasse K22?",
+      "expected": 19,
+      "output": "Det er 19 deler.",
+      "ids": [
+        128,
+        61,
+        129,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "no",
+      "bin": "K25",
+      "input": "Hvor mange deler er det i kasse K25?",
+      "expected": 34,
+      "output": "Det er 34 deler.",
+      "ids": [
+        128,
+        64,
+        129,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "no",
+      "bin": "K28",
+      "input": "Hvor mange deler er det i kasse K28?",
+      "expected": 13,
+      "output": "Det er 13 deler.",
+      "ids": [
+        128,
+        67,
+        129,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "no",
+      "bin": "K31",
+      "input": "Hvor mange deler er det i kasse K31?",
+      "expected": 28,
+      "output": "Det er 28 deler.",
+      "ids": [
+        128,
+        70,
+        129,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "no",
+      "bin": "K34",
+      "input": "Hvor mange deler er det i kasse K34?",
+      "expected": 43,
+      "output": "Det er 43 deler.",
+      "ids": [
+        128,
+        73,
+        129,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "sw",
+      "bin": "K21",
+      "input": "Kuna vitu vingapi kwenye sanduku K21?",
+      "expected": 38,
+      "output": "Kuna vitu 38.",
+      "ids": [
+        131,
+        60,
+        100,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "sw",
+      "bin": "K24",
+      "input": "Kuna vitu vingapi kwenye sanduku K24?",
+      "expected": 17,
+      "output": "Kuna vitu 17.",
+      "ids": [
+        131,
+        63,
+        100,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "sw",
+      "bin": "K27",
+      "input": "Kuna vitu vingapi kwenye sanduku K27?",
+      "expected": 32,
+      "output": "Kuna vitu 32.",
+      "ids": [
+        131,
+        66,
+        100,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "sw",
+      "bin": "K30",
+      "input": "Kuna vitu vingapi kwenye sanduku K30?",
+      "expected": 11,
+      "output": "Kuna vitu 11.",
+      "ids": [
+        131,
+        69,
+        100,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "sw",
+      "bin": "K33",
+      "input": "Kuna vitu vingapi kwenye sanduku K33?",
+      "expected": 26,
+      "output": "Kuna vitu 26.",
+      "ids": [
+        131,
+        72,
+        100,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "sw",
+      "bin": "K36",
+      "input": "Kuna vitu vingapi kwenye sanduku K36?",
+      "expected": 41,
+      "output": "Kuna vitu 41.",
+      "ids": [
+        131,
+        75,
+        100,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "th",
+      "bin": "K20",
+      "input": "ในกล่อง K20 มีของกี่ชิ้น",
+      "expected": 21,
+      "output": "มีของ 21 ชิ้น",
+      "ids": [
+        134,
+        59,
+        135,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "th",
+      "bin": "K23",
+      "input": "ในกล่อง K23 มีของกี่ชิ้น",
+      "expected": 36,
+      "output": "มีของ 36 ชิ้น",
+      "ids": [
+        134,
+        62,
+        135,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "th",
+      "bin": "K26",
+      "input": "ในกล่อง K26 มีของกี่ชิ้น",
+      "expected": 15,
+      "output": "มีของ 15 ชิ้น",
+      "ids": [
+        134,
+        65,
+        135,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "th",
+      "bin": "K29",
+      "input": "ในกล่อง K29 มีของกี่ชิ้น",
+      "expected": 30,
+      "output": "มีของ 30 ชิ้น",
+      "ids": [
+        134,
+        68,
+        135,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "th",
+      "bin": "K32",
+      "input": "ในกล่อง K32 มีของกี่ชิ้น",
+      "expected": 45,
+      "output": "มีของ 45 ชิ้น",
+      "ids": [
+        134,
+        71,
+        135,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "th",
+      "bin": "K35",
+      "input": "ในกล่อง K35 มีของกี่ชิ้น",
+      "expected": 24,
+      "output": "มีของ 24 ชิ้น",
+      "ids": [
+        134,
+        74,
+        135,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "tr",
+      "bin": "K19",
+      "input": "Kutu K19 içinde kaç parça var?",
+      "expected": 40,
+      "output": "Toplam 40 parça var.",
+      "ids": [
+        138,
+        58,
+        139,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "tr",
+      "bin": "K22",
+      "input": "Kutu K22 içinde kaç parça var?",
+      "expected": 19,
+      "output": "Toplam 19 parça var.",
+      "ids": [
+        138,
+        61,
+        139,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "tr",
+      "bin": "K25",
+      "input": "Kutu K25 içinde kaç parça var?",
+      "expected": 34,
+      "output": "Toplam 34 parça var.",
+      "ids": [
+        138,
+        64,
+        139,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "tr",
+      "bin": "K28",
+      "input": "Kutu K28 içinde kaç parça var?",
+      "expected": 13,
+      "output": "Toplam 13 parça var.",
+      "ids": [
+        138,
+        67,
+        139,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "tr",
+      "bin": "K31",
+      "input": "Kutu K31 içinde kaç parça var?",
+      "expected": 28,
+      "output": "Toplam 28 parça var.",
+      "ids": [
+        138,
+        70,
+        139,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "tr",
+      "bin": "K34",
+      "input": "Kutu K34 içinde kaç parça var?",
+      "expected": 43,
+      "output": "Toplam 43 parça var.",
+      "ids": [
+        138,
+        73,
+        139,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    }
+  ],
+  "fixed": [
+    {
+      "source": "zh",
+      "bin": "K19",
+      "input": "货箱 K19 里有多少件物品？",
+      "expected": 40,
+      "output": "全部で40個です。",
+      "ids": [
+        142,
+        58,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "zh",
+      "bin": "K22",
+      "input": "货箱 K22 里有多少件物品？",
+      "expected": 19,
+      "output": "全部で19個です。",
+      "ids": [
+        142,
+        61,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "zh",
+      "bin": "K25",
+      "input": "货箱 K25 里有多少件物品？",
+      "expected": 34,
+      "output": "全部で34個です。",
+      "ids": [
+        142,
+        64,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "zh",
+      "bin": "K28",
+      "input": "货箱 K28 里有多少件物品？",
+      "expected": 13,
+      "output": "全部で13個です。",
+      "ids": [
+        142,
+        67,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "zh",
+      "bin": "K31",
+      "input": "货箱 K31 里有多少件物品？",
+      "expected": 28,
+      "output": "全部で28個です。",
+      "ids": [
+        142,
+        70,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "zh",
+      "bin": "K34",
+      "input": "货箱 K34 里有多少件物品？",
+      "expected": 43,
+      "output": "全部で43個です。",
+      "ids": [
+        142,
+        73,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "en",
+      "bin": "K21",
+      "input": "How many items are in bin K21?",
+      "expected": 38,
+      "output": "全部で38個です。",
+      "ids": [
+        142,
+        60,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "en",
+      "bin": "K24",
+      "input": "How many items are in bin K24?",
+      "expected": 17,
+      "output": "全部で17個です。",
+      "ids": [
+        142,
+        63,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "en",
+      "bin": "K27",
+      "input": "How many items are in bin K27?",
+      "expected": 32,
+      "output": "全部で32個です。",
+      "ids": [
+        142,
+        66,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "en",
+      "bin": "K30",
+      "input": "How many items are in bin K30?",
+      "expected": 11,
+      "output": "全部で11個です。",
+      "ids": [
+        142,
+        69,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "en",
+      "bin": "K33",
+      "input": "How many items are in bin K33?",
+      "expected": 26,
+      "output": "全部で26個です。",
+      "ids": [
+        142,
+        72,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "en",
+      "bin": "K36",
+      "input": "How many items are in bin K36?",
+      "expected": 41,
+      "output": "全部で41個です。",
+      "ids": [
+        142,
+        75,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "de",
+      "bin": "K20",
+      "input": "Wie viele Teile sind im Behälter K20?",
+      "expected": 21,
+      "output": "全部で21個です。",
+      "ids": [
+        142,
+        59,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "de",
+      "bin": "K23",
+      "input": "Wie viele Teile sind im Behälter K23?",
+      "expected": 36,
+      "output": "全部で36個です。",
+      "ids": [
+        142,
+        62,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "de",
+      "bin": "K26",
+      "input": "Wie viele Teile sind im Behälter K26?",
+      "expected": 15,
+      "output": "全部で15個です。",
+      "ids": [
+        142,
+        65,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "de",
+      "bin": "K29",
+      "input": "Wie viele Teile sind im Behälter K29?",
+      "expected": 30,
+      "output": "全部で30個です。",
+      "ids": [
+        142,
+        68,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "de",
+      "bin": "K32",
+      "input": "Wie viele Teile sind im Behälter K32?",
+      "expected": 45,
+      "output": "全部で45個です。",
+      "ids": [
+        142,
+        71,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "de",
+      "bin": "K35",
+      "input": "Wie viele Teile sind im Behälter K35?",
+      "expected": 24,
+      "output": "全部で24個です。",
+      "ids": [
+        142,
+        74,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "fr",
+      "bin": "K19",
+      "input": "Combien de pièces y a-t-il dans le bac K19 ?",
+      "expected": 40,
+      "output": "全部で40個です。",
+      "ids": [
+        142,
+        58,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "fr",
+      "bin": "K22",
+      "input": "Combien de pièces y a-t-il dans le bac K22 ?",
+      "expected": 19,
+      "output": "全部で19個です。",
+      "ids": [
+        142,
+        61,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "fr",
+      "bin": "K25",
+      "input": "Combien de pièces y a-t-il dans le bac K25 ?",
+      "expected": 34,
+      "output": "全部で34個です。",
+      "ids": [
+        142,
+        64,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "fr",
+      "bin": "K28",
+      "input": "Combien de pièces y a-t-il dans le bac K28 ?",
+      "expected": 13,
+      "output": "全部で13個です。",
+      "ids": [
+        142,
+        67,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "fr",
+      "bin": "K31",
+      "input": "Combien de pièces y a-t-il dans le bac K31 ?",
+      "expected": 28,
+      "output": "全部で28個です。",
+      "ids": [
+        142,
+        70,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "fr",
+      "bin": "K34",
+      "input": "Combien de pièces y a-t-il dans le bac K34 ?",
+      "expected": 43,
+      "output": "全部で43個です。",
+      "ids": [
+        142,
+        73,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "es",
+      "bin": "K21",
+      "input": "¿Cuántas piezas hay en la caja K21?",
+      "expected": 38,
+      "output": "全部で38個です。",
+      "ids": [
+        142,
+        60,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "es",
+      "bin": "K24",
+      "input": "¿Cuántas piezas hay en la caja K24?",
+      "expected": 17,
+      "output": "全部で17個です。",
+      "ids": [
+        142,
+        63,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "es",
+      "bin": "K27",
+      "input": "¿Cuántas piezas hay en la caja K27?",
+      "expected": 32,
+      "output": "全部で32個です。",
+      "ids": [
+        142,
+        66,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "es",
+      "bin": "K30",
+      "input": "¿Cuántas piezas hay en la caja K30?",
+      "expected": 11,
+      "output": "全部で11個です。",
+      "ids": [
+        142,
+        69,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "es",
+      "bin": "K33",
+      "input": "¿Cuántas piezas hay en la caja K33?",
+      "expected": 26,
+      "output": "全部で26個です。",
+      "ids": [
+        142,
+        72,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "es",
+      "bin": "K36",
+      "input": "¿Cuántas piezas hay en la caja K36?",
+      "expected": 41,
+      "output": "全部で41個です。",
+      "ids": [
+        142,
+        75,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "ko",
+      "bin": "K20",
+      "input": "상자 K20 안에 물건이 몇 개 있나요?",
+      "expected": 21,
+      "output": "全部で21個です。",
+      "ids": [
+        142,
+        59,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "ko",
+      "bin": "K23",
+      "input": "상자 K23 안에 물건이 몇 개 있나요?",
+      "expected": 36,
+      "output": "全部で36個です。",
+      "ids": [
+        142,
+        62,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "ko",
+      "bin": "K26",
+      "input": "상자 K26 안에 물건이 몇 개 있나요?",
+      "expected": 15,
+      "output": "全部で15個です。",
+      "ids": [
+        142,
+        65,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "ko",
+      "bin": "K29",
+      "input": "상자 K29 안에 물건이 몇 개 있나요?",
+      "expected": 30,
+      "output": "全部で30個です。",
+      "ids": [
+        142,
+        68,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "ko",
+      "bin": "K32",
+      "input": "상자 K32 안에 물건이 몇 개 있나요?",
+      "expected": 45,
+      "output": "全部で45個です。",
+      "ids": [
+        142,
+        71,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "ko",
+      "bin": "K35",
+      "input": "상자 K35 안에 물건이 몇 개 있나요?",
+      "expected": 24,
+      "output": "全部で24個です。",
+      "ids": [
+        142,
+        74,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "ru",
+      "bin": "K19",
+      "input": "Сколько предметов в ящике K19?",
+      "expected": 40,
+      "output": "全部で40個です。",
+      "ids": [
+        142,
+        58,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "ru",
+      "bin": "K22",
+      "input": "Сколько предметов в ящике K22?",
+      "expected": 19,
+      "output": "全部で19個です。",
+      "ids": [
+        142,
+        61,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "ru",
+      "bin": "K25",
+      "input": "Сколько предметов в ящике K25?",
+      "expected": 34,
+      "output": "全部で34個です。",
+      "ids": [
+        142,
+        64,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "ru",
+      "bin": "K28",
+      "input": "Сколько предметов в ящике K28?",
+      "expected": 13,
+      "output": "全部で13個です。",
+      "ids": [
+        142,
+        67,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "ru",
+      "bin": "K31",
+      "input": "Сколько предметов в ящике K31?",
+      "expected": 28,
+      "output": "全部で28個です。",
+      "ids": [
+        142,
+        70,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "ru",
+      "bin": "K34",
+      "input": "Сколько предметов в ящике K34?",
+      "expected": 43,
+      "output": "全部で43個です。",
+      "ids": [
+        142,
+        73,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "hi",
+      "bin": "K21",
+      "input": "डिब्बे K21 में कितनी वस्तुएँ हैं?",
+      "expected": 38,
+      "output": "全部で38個です。",
+      "ids": [
+        142,
+        60,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "hi",
+      "bin": "K24",
+      "input": "डिब्बे K24 में कितनी वस्तुएँ हैं?",
+      "expected": 17,
+      "output": "全部で17個です。",
+      "ids": [
+        142,
+        63,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "hi",
+      "bin": "K27",
+      "input": "डिब्बे K27 में कितनी वस्तुएँ हैं?",
+      "expected": 32,
+      "output": "全部で32個です。",
+      "ids": [
+        142,
+        66,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "hi",
+      "bin": "K30",
+      "input": "डिब्बे K30 में कितनी वस्तुएँ हैं?",
+      "expected": 11,
+      "output": "全部で11個です。",
+      "ids": [
+        142,
+        69,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "hi",
+      "bin": "K33",
+      "input": "डिब्बे K33 में कितनी वस्तुएँ हैं?",
+      "expected": 26,
+      "output": "全部で26個です。",
+      "ids": [
+        142,
+        72,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "hi",
+      "bin": "K36",
+      "input": "डिब्बे K36 में कितनी वस्तुएँ हैं?",
+      "expected": 41,
+      "output": "全部で41個です。",
+      "ids": [
+        142,
+        75,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "ar",
+      "bin": "K20",
+      "input": "كم عدد القطع في الصندوق K20؟",
+      "expected": 21,
+      "output": "全部で21個です。",
+      "ids": [
+        142,
+        59,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "ar",
+      "bin": "K23",
+      "input": "كم عدد القطع في الصندوق K23؟",
+      "expected": 36,
+      "output": "全部で36個です。",
+      "ids": [
+        142,
+        62,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "ar",
+      "bin": "K26",
+      "input": "كم عدد القطع في الصندوق K26؟",
+      "expected": 15,
+      "output": "全部で15個です。",
+      "ids": [
+        142,
+        65,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "ar",
+      "bin": "K29",
+      "input": "كم عدد القطع في الصندوق K29؟",
+      "expected": 30,
+      "output": "全部で30個です。",
+      "ids": [
+        142,
+        68,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "ar",
+      "bin": "K32",
+      "input": "كم عدد القطع في الصندوق K32؟",
+      "expected": 45,
+      "output": "全部で45個です。",
+      "ids": [
+        142,
+        71,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "ar",
+      "bin": "K35",
+      "input": "كم عدد القطع في الصندوق K35؟",
+      "expected": 24,
+      "output": "全部で24個です。",
+      "ids": [
+        142,
+        74,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "cs",
+      "bin": "K19",
+      "input": "Kolik kusů je v boxu K19?",
+      "expected": 40,
+      "output": "全部で40個です。",
+      "ids": [
+        142,
+        58,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "cs",
+      "bin": "K22",
+      "input": "Kolik kusů je v boxu K22?",
+      "expected": 19,
+      "output": "全部で19個です。",
+      "ids": [
+        142,
+        61,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "cs",
+      "bin": "K25",
+      "input": "Kolik kusů je v boxu K25?",
+      "expected": 34,
+      "output": "全部で34個です。",
+      "ids": [
+        142,
+        64,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "cs",
+      "bin": "K28",
+      "input": "Kolik kusů je v boxu K28?",
+      "expected": 13,
+      "output": "全部で13個です。",
+      "ids": [
+        142,
+        67,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "cs",
+      "bin": "K31",
+      "input": "Kolik kusů je v boxu K31?",
+      "expected": 28,
+      "output": "全部で28個です。",
+      "ids": [
+        142,
+        70,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "cs",
+      "bin": "K34",
+      "input": "Kolik kusů je v boxu K34?",
+      "expected": 43,
+      "output": "全部で43個です。",
+      "ids": [
+        142,
+        73,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "el",
+      "bin": "K21",
+      "input": "Πόσα τεμάχια έχει το κιβώτιο K21;",
+      "expected": 38,
+      "output": "全部で38個です。",
+      "ids": [
+        142,
+        60,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "el",
+      "bin": "K24",
+      "input": "Πόσα τεμάχια έχει το κιβώτιο K24;",
+      "expected": 17,
+      "output": "全部で17個です。",
+      "ids": [
+        142,
+        63,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "el",
+      "bin": "K27",
+      "input": "Πόσα τεμάχια έχει το κιβώτιο K27;",
+      "expected": 32,
+      "output": "全部で32個です。",
+      "ids": [
+        142,
+        66,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "el",
+      "bin": "K30",
+      "input": "Πόσα τεμάχια έχει το κιβώτιο K30;",
+      "expected": 11,
+      "output": "全部で11個です。",
+      "ids": [
+        142,
+        69,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "el",
+      "bin": "K33",
+      "input": "Πόσα τεμάχια έχει το κιβώτιο K33;",
+      "expected": 26,
+      "output": "全部で26個です。",
+      "ids": [
+        142,
+        72,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "el",
+      "bin": "K36",
+      "input": "Πόσα τεμάχια έχει το κιβώτιο K36;",
+      "expected": 41,
+      "output": "全部で41個です。",
+      "ids": [
+        142,
+        75,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "fa",
+      "bin": "K20",
+      "input": "در جعبهٔ K20 چند قطعه وجود دارد؟",
+      "expected": 21,
+      "output": "全部で21個です。",
+      "ids": [
+        142,
+        59,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "fa",
+      "bin": "K23",
+      "input": "در جعبهٔ K23 چند قطعه وجود دارد؟",
+      "expected": 36,
+      "output": "全部で36個です。",
+      "ids": [
+        142,
+        62,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "fa",
+      "bin": "K26",
+      "input": "در جعبهٔ K26 چند قطعه وجود دارد؟",
+      "expected": 15,
+      "output": "全部で15個です。",
+      "ids": [
+        142,
+        65,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "fa",
+      "bin": "K29",
+      "input": "در جعبهٔ K29 چند قطعه وجود دارد؟",
+      "expected": 30,
+      "output": "全部で30個です。",
+      "ids": [
+        142,
+        68,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "fa",
+      "bin": "K32",
+      "input": "در جعبهٔ K32 چند قطعه وجود دارد؟",
+      "expected": 45,
+      "output": "全部で45個です。",
+      "ids": [
+        142,
+        71,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "fa",
+      "bin": "K35",
+      "input": "در جعبهٔ K35 چند قطعه وجود دارد؟",
+      "expected": 24,
+      "output": "全部で24個です。",
+      "ids": [
+        142,
+        74,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "vi",
+      "bin": "K19",
+      "input": "Trong hộp K19 có bao nhiêu món đồ?",
+      "expected": 40,
+      "output": "全部で40個です。",
+      "ids": [
+        142,
+        58,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "vi",
+      "bin": "K22",
+      "input": "Trong hộp K22 có bao nhiêu món đồ?",
+      "expected": 19,
+      "output": "全部で19個です。",
+      "ids": [
+        142,
+        61,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "vi",
+      "bin": "K25",
+      "input": "Trong hộp K25 có bao nhiêu món đồ?",
+      "expected": 34,
+      "output": "全部で34個です。",
+      "ids": [
+        142,
+        64,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "vi",
+      "bin": "K28",
+      "input": "Trong hộp K28 có bao nhiêu món đồ?",
+      "expected": 13,
+      "output": "全部で13個です。",
+      "ids": [
+        142,
+        67,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "vi",
+      "bin": "K31",
+      "input": "Trong hộp K31 có bao nhiêu món đồ?",
+      "expected": 28,
+      "output": "全部で28個です。",
+      "ids": [
+        142,
+        70,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "vi",
+      "bin": "K34",
+      "input": "Trong hộp K34 có bao nhiêu món đồ?",
+      "expected": 43,
+      "output": "全部で43個です。",
+      "ids": [
+        142,
+        73,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "uk",
+      "bin": "K21",
+      "input": "Скільки предметів у ящику K21?",
+      "expected": 38,
+      "output": "全部で38個です。",
+      "ids": [
+        142,
+        60,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "uk",
+      "bin": "K24",
+      "input": "Скільки предметів у ящику K24?",
+      "expected": 17,
+      "output": "全部で17個です。",
+      "ids": [
+        142,
+        63,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "uk",
+      "bin": "K27",
+      "input": "Скільки предметів у ящику K27?",
+      "expected": 32,
+      "output": "全部で32個です。",
+      "ids": [
+        142,
+        66,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "uk",
+      "bin": "K30",
+      "input": "Скільки предметів у ящику K30?",
+      "expected": 11,
+      "output": "全部で11個です。",
+      "ids": [
+        142,
+        69,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "uk",
+      "bin": "K33",
+      "input": "Скільки предметів у ящику K33?",
+      "expected": 26,
+      "output": "全部で26個です。",
+      "ids": [
+        142,
+        72,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "uk",
+      "bin": "K36",
+      "input": "Скільки предметів у ящику K36?",
+      "expected": 41,
+      "output": "全部で41個です。",
+      "ids": [
+        142,
+        75,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "mt",
+      "bin": "K20",
+      "input": "Kemm hemm oġġetti fil-kaxxa K20?",
+      "expected": 21,
+      "output": "全部で21個です。",
+      "ids": [
+        142,
+        59,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "mt",
+      "bin": "K23",
+      "input": "Kemm hemm oġġetti fil-kaxxa K23?",
+      "expected": 36,
+      "output": "全部で36個です。",
+      "ids": [
+        142,
+        62,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "mt",
+      "bin": "K26",
+      "input": "Kemm hemm oġġetti fil-kaxxa K26?",
+      "expected": 15,
+      "output": "全部で15個です。",
+      "ids": [
+        142,
+        65,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "mt",
+      "bin": "K29",
+      "input": "Kemm hemm oġġetti fil-kaxxa K29?",
+      "expected": 30,
+      "output": "全部で30個です。",
+      "ids": [
+        142,
+        68,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "mt",
+      "bin": "K32",
+      "input": "Kemm hemm oġġetti fil-kaxxa K32?",
+      "expected": 45,
+      "output": "全部で45個です。",
+      "ids": [
+        142,
+        71,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "mt",
+      "bin": "K35",
+      "input": "Kemm hemm oġġetti fil-kaxxa K35?",
+      "expected": 24,
+      "output": "全部で24個です。",
+      "ids": [
+        142,
+        74,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "no",
+      "bin": "K19",
+      "input": "Hvor mange deler er det i kasse K19?",
+      "expected": 40,
+      "output": "全部で40個です。",
+      "ids": [
+        142,
+        58,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "no",
+      "bin": "K22",
+      "input": "Hvor mange deler er det i kasse K22?",
+      "expected": 19,
+      "output": "全部で19個です。",
+      "ids": [
+        142,
+        61,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "no",
+      "bin": "K25",
+      "input": "Hvor mange deler er det i kasse K25?",
+      "expected": 34,
+      "output": "全部で34個です。",
+      "ids": [
+        142,
+        64,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "no",
+      "bin": "K28",
+      "input": "Hvor mange deler er det i kasse K28?",
+      "expected": 13,
+      "output": "全部で13個です。",
+      "ids": [
+        142,
+        67,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "no",
+      "bin": "K31",
+      "input": "Hvor mange deler er det i kasse K31?",
+      "expected": 28,
+      "output": "全部で28全部で28個です。",
+      "ids": [
+        142,
+        70,
+        142,
+        70,
+        143,
+        3
+      ],
+      "ja": false,
+      "num": false,
+      "joint": false
+    },
+    {
+      "source": "no",
+      "bin": "K34",
+      "input": "Hvor mange deler er det i kasse K34?",
+      "expected": 43,
+      "output": "全部で43全部で43個です。",
+      "ids": [
+        142,
+        73,
+        142,
+        73,
+        143,
+        3
+      ],
+      "ja": false,
+      "num": false,
+      "joint": false
+    },
+    {
+      "source": "sw",
+      "bin": "K21",
+      "input": "Kuna vitu vingapi kwenye sanduku K21?",
+      "expected": 38,
+      "output": "全部で38個です。",
+      "ids": [
+        142,
+        60,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "sw",
+      "bin": "K24",
+      "input": "Kuna vitu vingapi kwenye sanduku K24?",
+      "expected": 17,
+      "output": "全部で17個です。",
+      "ids": [
+        142,
+        63,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "sw",
+      "bin": "K27",
+      "input": "Kuna vitu vingapi kwenye sanduku K27?",
+      "expected": 32,
+      "output": "全部で32個です。",
+      "ids": [
+        142,
+        66,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "sw",
+      "bin": "K30",
+      "input": "Kuna vitu vingapi kwenye sanduku K30?",
+      "expected": 11,
+      "output": "全部で11個です。",
+      "ids": [
+        142,
+        69,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "sw",
+      "bin": "K33",
+      "input": "Kuna vitu vingapi kwenye sanduku K33?",
+      "expected": 26,
+      "output": "全部で26個です。",
+      "ids": [
+        142,
+        72,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "sw",
+      "bin": "K36",
+      "input": "Kuna vitu vingapi kwenye sanduku K36?",
+      "expected": 41,
+      "output": "全部で41個です。",
+      "ids": [
+        142,
+        75,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "th",
+      "bin": "K20",
+      "input": "ในกล่อง K20 มีของกี่ชิ้น",
+      "expected": 21,
+      "output": "全部で21個です。",
+      "ids": [
+        142,
+        59,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "th",
+      "bin": "K23",
+      "input": "ในกล่อง K23 มีของกี่ชิ้น",
+      "expected": 36,
+      "output": "全部で36個です。",
+      "ids": [
+        142,
+        62,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "th",
+      "bin": "K26",
+      "input": "ในกล่อง K26 มีของกี่ชิ้น",
+      "expected": 15,
+      "output": "全部で15個です。",
+      "ids": [
+        142,
+        65,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "th",
+      "bin": "K29",
+      "input": "ในกล่อง K29 มีของกี่ชิ้น",
+      "expected": 30,
+      "output": "全部で30個です。",
+      "ids": [
+        142,
+        68,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "th",
+      "bin": "K32",
+      "input": "ในกล่อง K32 มีของกี่ชิ้น",
+      "expected": 45,
+      "output": "全部で45個です。",
+      "ids": [
+        142,
+        71,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "th",
+      "bin": "K35",
+      "input": "ในกล่อง K35 มีของกี่ชิ้น",
+      "expected": 24,
+      "output": "全部で24個です。",
+      "ids": [
+        142,
+        74,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "tr",
+      "bin": "K19",
+      "input": "Kutu K19 içinde kaç parça var?",
+      "expected": 40,
+      "output": "全部で40個です。",
+      "ids": [
+        142,
+        58,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "tr",
+      "bin": "K22",
+      "input": "Kutu K22 içinde kaç parça var?",
+      "expected": 19,
+      "output": "全部で19個です。",
+      "ids": [
+        142,
+        61,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "tr",
+      "bin": "K25",
+      "input": "Kutu K25 içinde kaç parça var?",
+      "expected": 34,
+      "output": "全部で34個です。",
+      "ids": [
+        142,
+        64,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "tr",
+      "bin": "K28",
+      "input": "Kutu K28 içinde kaç parça var?",
+      "expected": 13,
+      "output": "全部で13個です。",
+      "ids": [
+        142,
+        67,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "tr",
+      "bin": "K31",
+      "input": "Kutu K31 içinde kaç parça var?",
+      "expected": 28,
+      "output": "全部で28個です。",
+      "ids": [
+        142,
+        70,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "tr",
+      "bin": "K34",
+      "input": "Kutu K34 içinde kaç parça var?",
+      "expected": 43,
+      "output": "全部で43個です。",
+      "ids": [
+        142,
+        73,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    }
+  ],
+  "gate": [
+    {
+      "source": "zh",
+      "bin": "K19",
+      "input": "货箱 K19 里有多少件物品？",
+      "expected": 40,
+      "output": "全部で40個です。",
+      "ids": [
+        142,
+        58,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "zh",
+      "bin": "K22",
+      "input": "货箱 K22 里有多少件物品？",
+      "expected": 19,
+      "output": "全部で19個です。",
+      "ids": [
+        142,
+        61,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "zh",
+      "bin": "K25",
+      "input": "货箱 K25 里有多少件物品？",
+      "expected": 34,
+      "output": "全部で34個です。",
+      "ids": [
+        142,
+        64,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "zh",
+      "bin": "K28",
+      "input": "货箱 K28 里有多少件物品？",
+      "expected": 13,
+      "output": "全部で13個です。",
+      "ids": [
+        142,
+        67,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "zh",
+      "bin": "K31",
+      "input": "货箱 K31 里有多少件物品？",
+      "expected": 28,
+      "output": "全部で28個です。",
+      "ids": [
+        142,
+        70,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "zh",
+      "bin": "K34",
+      "input": "货箱 K34 里有多少件物品？",
+      "expected": 43,
+      "output": "全部で43個です。",
+      "ids": [
+        142,
+        73,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "en",
+      "bin": "K21",
+      "input": "How many items are in bin K21?",
+      "expected": 38,
+      "output": "全部で38個です。",
+      "ids": [
+        142,
+        60,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "en",
+      "bin": "K24",
+      "input": "How many items are in bin K24?",
+      "expected": 17,
+      "output": "全部で17個です。",
+      "ids": [
+        142,
+        63,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "en",
+      "bin": "K27",
+      "input": "How many items are in bin K27?",
+      "expected": 32,
+      "output": "全部で32個です。",
+      "ids": [
+        142,
+        66,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "en",
+      "bin": "K30",
+      "input": "How many items are in bin K30?",
+      "expected": 11,
+      "output": "全部で11個です。",
+      "ids": [
+        142,
+        69,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "en",
+      "bin": "K33",
+      "input": "How many items are in bin K33?",
+      "expected": 26,
+      "output": "全部で26個です。",
+      "ids": [
+        142,
+        72,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "en",
+      "bin": "K36",
+      "input": "How many items are in bin K36?",
+      "expected": 41,
+      "output": "全部で41個です。",
+      "ids": [
+        142,
+        75,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "de",
+      "bin": "K20",
+      "input": "Wie viele Teile sind im Behälter K20?",
+      "expected": 21,
+      "output": "全部で21個です。",
+      "ids": [
+        142,
+        59,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "de",
+      "bin": "K23",
+      "input": "Wie viele Teile sind im Behälter K23?",
+      "expected": 36,
+      "output": "全部で36個です。",
+      "ids": [
+        142,
+        62,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "de",
+      "bin": "K26",
+      "input": "Wie viele Teile sind im Behälter K26?",
+      "expected": 15,
+      "output": "全部で15個です。",
+      "ids": [
+        142,
+        65,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "de",
+      "bin": "K29",
+      "input": "Wie viele Teile sind im Behälter K29?",
+      "expected": 30,
+      "output": "全部で30個です。",
+      "ids": [
+        142,
+        68,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "de",
+      "bin": "K32",
+      "input": "Wie viele Teile sind im Behälter K32?",
+      "expected": 45,
+      "output": "全部で45個です。",
+      "ids": [
+        142,
+        71,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "de",
+      "bin": "K35",
+      "input": "Wie viele Teile sind im Behälter K35?",
+      "expected": 24,
+      "output": "全部で24個です。",
+      "ids": [
+        142,
+        74,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "fr",
+      "bin": "K19",
+      "input": "Combien de pièces y a-t-il dans le bac K19 ?",
+      "expected": 40,
+      "output": "全部で40個です。",
+      "ids": [
+        142,
+        58,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "fr",
+      "bin": "K22",
+      "input": "Combien de pièces y a-t-il dans le bac K22 ?",
+      "expected": 19,
+      "output": "全部で19個です。",
+      "ids": [
+        142,
+        61,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "fr",
+      "bin": "K25",
+      "input": "Combien de pièces y a-t-il dans le bac K25 ?",
+      "expected": 34,
+      "output": "全部で34個です。",
+      "ids": [
+        142,
+        64,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "fr",
+      "bin": "K28",
+      "input": "Combien de pièces y a-t-il dans le bac K28 ?",
+      "expected": 13,
+      "output": "全部で13個です。",
+      "ids": [
+        142,
+        67,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "fr",
+      "bin": "K31",
+      "input": "Combien de pièces y a-t-il dans le bac K31 ?",
+      "expected": 28,
+      "output": "全部で28個です。",
+      "ids": [
+        142,
+        70,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "fr",
+      "bin": "K34",
+      "input": "Combien de pièces y a-t-il dans le bac K34 ?",
+      "expected": 43,
+      "output": "全部で43個です。",
+      "ids": [
+        142,
+        73,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "es",
+      "bin": "K21",
+      "input": "¿Cuántas piezas hay en la caja K21?",
+      "expected": 38,
+      "output": "全部で38個です。",
+      "ids": [
+        142,
+        60,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "es",
+      "bin": "K24",
+      "input": "¿Cuántas piezas hay en la caja K24?",
+      "expected": 17,
+      "output": "全部で17個です。",
+      "ids": [
+        142,
+        63,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "es",
+      "bin": "K27",
+      "input": "¿Cuántas piezas hay en la caja K27?",
+      "expected": 32,
+      "output": "全部で32個です。",
+      "ids": [
+        142,
+        66,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "es",
+      "bin": "K30",
+      "input": "¿Cuántas piezas hay en la caja K30?",
+      "expected": 11,
+      "output": "全部で11個です。",
+      "ids": [
+        142,
+        69,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "es",
+      "bin": "K33",
+      "input": "¿Cuántas piezas hay en la caja K33?",
+      "expected": 26,
+      "output": "全部で26個です。",
+      "ids": [
+        142,
+        72,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "es",
+      "bin": "K36",
+      "input": "¿Cuántas piezas hay en la caja K36?",
+      "expected": 41,
+      "output": "全部で41個です。",
+      "ids": [
+        142,
+        75,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "ko",
+      "bin": "K20",
+      "input": "상자 K20 안에 물건이 몇 개 있나요?",
+      "expected": 21,
+      "output": "全部で21個です。",
+      "ids": [
+        142,
+        59,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "ko",
+      "bin": "K23",
+      "input": "상자 K23 안에 물건이 몇 개 있나요?",
+      "expected": 36,
+      "output": "全部で36個です。",
+      "ids": [
+        142,
+        62,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "ko",
+      "bin": "K26",
+      "input": "상자 K26 안에 물건이 몇 개 있나요?",
+      "expected": 15,
+      "output": "全部で15個です。",
+      "ids": [
+        142,
+        65,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "ko",
+      "bin": "K29",
+      "input": "상자 K29 안에 물건이 몇 개 있나요?",
+      "expected": 30,
+      "output": "全部で30個です。",
+      "ids": [
+        142,
+        68,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "ko",
+      "bin": "K32",
+      "input": "상자 K32 안에 물건이 몇 개 있나요?",
+      "expected": 45,
+      "output": "全部で45個です。",
+      "ids": [
+        142,
+        71,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "ko",
+      "bin": "K35",
+      "input": "상자 K35 안에 물건이 몇 개 있나요?",
+      "expected": 24,
+      "output": "全部で24個です。",
+      "ids": [
+        142,
+        74,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "ru",
+      "bin": "K19",
+      "input": "Сколько предметов в ящике K19?",
+      "expected": 40,
+      "output": "全部で40個です。",
+      "ids": [
+        142,
+        58,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "ru",
+      "bin": "K22",
+      "input": "Сколько предметов в ящике K22?",
+      "expected": 19,
+      "output": "全部で19個です。",
+      "ids": [
+        142,
+        61,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "ru",
+      "bin": "K25",
+      "input": "Сколько предметов в ящике K25?",
+      "expected": 34,
+      "output": "全部で34個です。",
+      "ids": [
+        142,
+        64,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "ru",
+      "bin": "K28",
+      "input": "Сколько предметов в ящике K28?",
+      "expected": 13,
+      "output": "全部で13個です。",
+      "ids": [
+        142,
+        67,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "ru",
+      "bin": "K31",
+      "input": "Сколько предметов в ящике K31?",
+      "expected": 28,
+      "output": "全部で28個です。",
+      "ids": [
+        142,
+        70,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "ru",
+      "bin": "K34",
+      "input": "Сколько предметов в ящике K34?",
+      "expected": 43,
+      "output": "全部で43個です。",
+      "ids": [
+        142,
+        73,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "hi",
+      "bin": "K21",
+      "input": "डिब्बे K21 में कितनी वस्तुएँ हैं?",
+      "expected": 38,
+      "output": "全部で38個です。",
+      "ids": [
+        142,
+        60,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "hi",
+      "bin": "K24",
+      "input": "डिब्बे K24 में कितनी वस्तुएँ हैं?",
+      "expected": 17,
+      "output": "全部で17個です。",
+      "ids": [
+        142,
+        63,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "hi",
+      "bin": "K27",
+      "input": "डिब्बे K27 में कितनी वस्तुएँ हैं?",
+      "expected": 32,
+      "output": "全部で32個です。",
+      "ids": [
+        142,
+        66,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "hi",
+      "bin": "K30",
+      "input": "डिब्बे K30 में कितनी वस्तुएँ हैं?",
+      "expected": 11,
+      "output": "全部で11個です。",
+      "ids": [
+        142,
+        69,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "hi",
+      "bin": "K33",
+      "input": "डिब्बे K33 में कितनी वस्तुएँ हैं?",
+      "expected": 26,
+      "output": "全部で26個です。",
+      "ids": [
+        142,
+        72,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "hi",
+      "bin": "K36",
+      "input": "डिब्बे K36 में कितनी वस्तुएँ हैं?",
+      "expected": 41,
+      "output": "全部で41個です。",
+      "ids": [
+        142,
+        75,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "ar",
+      "bin": "K20",
+      "input": "كم عدد القطع في الصندوق K20؟",
+      "expected": 21,
+      "output": "全部で21個です。",
+      "ids": [
+        142,
+        59,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "ar",
+      "bin": "K23",
+      "input": "كم عدد القطع في الصندوق K23؟",
+      "expected": 36,
+      "output": "全部で36個です。",
+      "ids": [
+        142,
+        62,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "ar",
+      "bin": "K26",
+      "input": "كم عدد القطع في الصندوق K26؟",
+      "expected": 15,
+      "output": "全部で15個です。",
+      "ids": [
+        142,
+        65,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "ar",
+      "bin": "K29",
+      "input": "كم عدد القطع في الصندوق K29؟",
+      "expected": 30,
+      "output": "全部で30個です。",
+      "ids": [
+        142,
+        68,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "ar",
+      "bin": "K32",
+      "input": "كم عدد القطع في الصندوق K32؟",
+      "expected": 45,
+      "output": "全部で45個です。",
+      "ids": [
+        142,
+        71,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "ar",
+      "bin": "K35",
+      "input": "كم عدد القطع في الصندوق K35؟",
+      "expected": 24,
+      "output": "全部で24個です。",
+      "ids": [
+        142,
+        74,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "cs",
+      "bin": "K19",
+      "input": "Kolik kusů je v boxu K19?",
+      "expected": 40,
+      "output": "全部で40個です。",
+      "ids": [
+        142,
+        58,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "cs",
+      "bin": "K22",
+      "input": "Kolik kusů je v boxu K22?",
+      "expected": 19,
+      "output": "全部で19個です。",
+      "ids": [
+        142,
+        61,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "cs",
+      "bin": "K25",
+      "input": "Kolik kusů je v boxu K25?",
+      "expected": 34,
+      "output": "全部で34個です。",
+      "ids": [
+        142,
+        64,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "cs",
+      "bin": "K28",
+      "input": "Kolik kusů je v boxu K28?",
+      "expected": 13,
+      "output": "全部で13個です。",
+      "ids": [
+        142,
+        67,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "cs",
+      "bin": "K31",
+      "input": "Kolik kusů je v boxu K31?",
+      "expected": 28,
+      "output": "全部で28個です。",
+      "ids": [
+        142,
+        70,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "cs",
+      "bin": "K34",
+      "input": "Kolik kusů je v boxu K34?",
+      "expected": 43,
+      "output": "全部で43個です。",
+      "ids": [
+        142,
+        73,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "el",
+      "bin": "K21",
+      "input": "Πόσα τεμάχια έχει το κιβώτιο K21;",
+      "expected": 38,
+      "output": "全部で38個です。",
+      "ids": [
+        142,
+        60,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "el",
+      "bin": "K24",
+      "input": "Πόσα τεμάχια έχει το κιβώτιο K24;",
+      "expected": 17,
+      "output": "全部で17個です。",
+      "ids": [
+        142,
+        63,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "el",
+      "bin": "K27",
+      "input": "Πόσα τεμάχια έχει το κιβώτιο K27;",
+      "expected": 32,
+      "output": "全部で32個です。",
+      "ids": [
+        142,
+        66,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "el",
+      "bin": "K30",
+      "input": "Πόσα τεμάχια έχει το κιβώτιο K30;",
+      "expected": 11,
+      "output": "全部で11個です。",
+      "ids": [
+        142,
+        69,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "el",
+      "bin": "K33",
+      "input": "Πόσα τεμάχια έχει το κιβώτιο K33;",
+      "expected": 26,
+      "output": "全部で26個です。",
+      "ids": [
+        142,
+        72,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "el",
+      "bin": "K36",
+      "input": "Πόσα τεμάχια έχει το κιβώτιο K36;",
+      "expected": 41,
+      "output": "全部で41個です。",
+      "ids": [
+        142,
+        75,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "fa",
+      "bin": "K20",
+      "input": "در جعبهٔ K20 چند قطعه وجود دارد؟",
+      "expected": 21,
+      "output": "全部で21個です。",
+      "ids": [
+        142,
+        59,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "fa",
+      "bin": "K23",
+      "input": "در جعبهٔ K23 چند قطعه وجود دارد؟",
+      "expected": 36,
+      "output": "全部で36個です。",
+      "ids": [
+        142,
+        62,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "fa",
+      "bin": "K26",
+      "input": "در جعبهٔ K26 چند قطعه وجود دارد؟",
+      "expected": 15,
+      "output": "全部で15個です。",
+      "ids": [
+        142,
+        65,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "fa",
+      "bin": "K29",
+      "input": "در جعبهٔ K29 چند قطعه وجود دارد؟",
+      "expected": 30,
+      "output": "全部で30個です。",
+      "ids": [
+        142,
+        68,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "fa",
+      "bin": "K32",
+      "input": "در جعبهٔ K32 چند قطعه وجود دارد؟",
+      "expected": 45,
+      "output": "全部で45個です。",
+      "ids": [
+        142,
+        71,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "fa",
+      "bin": "K35",
+      "input": "در جعبهٔ K35 چند قطعه وجود دارد؟",
+      "expected": 24,
+      "output": "全部で24個です。",
+      "ids": [
+        142,
+        74,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "vi",
+      "bin": "K19",
+      "input": "Trong hộp K19 có bao nhiêu món đồ?",
+      "expected": 40,
+      "output": "全部で40個です。",
+      "ids": [
+        142,
+        58,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "vi",
+      "bin": "K22",
+      "input": "Trong hộp K22 có bao nhiêu món đồ?",
+      "expected": 19,
+      "output": "全部で19個です。",
+      "ids": [
+        142,
+        61,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "vi",
+      "bin": "K25",
+      "input": "Trong hộp K25 có bao nhiêu món đồ?",
+      "expected": 34,
+      "output": "全部で34個です。",
+      "ids": [
+        142,
+        64,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "vi",
+      "bin": "K28",
+      "input": "Trong hộp K28 có bao nhiêu món đồ?",
+      "expected": 13,
+      "output": "全部で13個です。",
+      "ids": [
+        142,
+        67,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "vi",
+      "bin": "K31",
+      "input": "Trong hộp K31 có bao nhiêu món đồ?",
+      "expected": 28,
+      "output": "全部で28個です。",
+      "ids": [
+        142,
+        70,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "vi",
+      "bin": "K34",
+      "input": "Trong hộp K34 có bao nhiêu món đồ?",
+      "expected": 43,
+      "output": "全部で43個です。",
+      "ids": [
+        142,
+        73,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "uk",
+      "bin": "K21",
+      "input": "Скільки предметів у ящику K21?",
+      "expected": 38,
+      "output": "全部で38個です。",
+      "ids": [
+        142,
+        60,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "uk",
+      "bin": "K24",
+      "input": "Скільки предметів у ящику K24?",
+      "expected": 17,
+      "output": "全部で17個です。",
+      "ids": [
+        142,
+        63,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "uk",
+      "bin": "K27",
+      "input": "Скільки предметів у ящику K27?",
+      "expected": 32,
+      "output": "全部で32個です。",
+      "ids": [
+        142,
+        66,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "uk",
+      "bin": "K30",
+      "input": "Скільки предметів у ящику K30?",
+      "expected": 11,
+      "output": "全部で11個です。",
+      "ids": [
+        142,
+        69,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "uk",
+      "bin": "K33",
+      "input": "Скільки предметів у ящику K33?",
+      "expected": 26,
+      "output": "全部で26個です。",
+      "ids": [
+        142,
+        72,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "uk",
+      "bin": "K36",
+      "input": "Скільки предметів у ящику K36?",
+      "expected": 41,
+      "output": "全部で41個です。",
+      "ids": [
+        142,
+        75,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "mt",
+      "bin": "K20",
+      "input": "Kemm hemm oġġetti fil-kaxxa K20?",
+      "expected": 21,
+      "output": "全部で21個です。",
+      "ids": [
+        142,
+        59,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "mt",
+      "bin": "K23",
+      "input": "Kemm hemm oġġetti fil-kaxxa K23?",
+      "expected": 36,
+      "output": "全部で36個です。",
+      "ids": [
+        142,
+        62,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "mt",
+      "bin": "K26",
+      "input": "Kemm hemm oġġetti fil-kaxxa K26?",
+      "expected": 15,
+      "output": "全部で15個です。",
+      "ids": [
+        142,
+        65,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "mt",
+      "bin": "K29",
+      "input": "Kemm hemm oġġetti fil-kaxxa K29?",
+      "expected": 30,
+      "output": "全部で30個です。",
+      "ids": [
+        142,
+        68,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "mt",
+      "bin": "K32",
+      "input": "Kemm hemm oġġetti fil-kaxxa K32?",
+      "expected": 45,
+      "output": "全部で45個です。",
+      "ids": [
+        142,
+        71,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "mt",
+      "bin": "K35",
+      "input": "Kemm hemm oġġetti fil-kaxxa K35?",
+      "expected": 24,
+      "output": "全部で24個です。",
+      "ids": [
+        142,
+        74,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "no",
+      "bin": "K19",
+      "input": "Hvor mange deler er det i kasse K19?",
+      "expected": 40,
+      "output": "全部で40個です。",
+      "ids": [
+        142,
+        58,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "no",
+      "bin": "K22",
+      "input": "Hvor mange deler er det i kasse K22?",
+      "expected": 19,
+      "output": "全部で19 ชิ้น",
+      "ids": [
+        142,
+        61,
+        135,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "no",
+      "bin": "K25",
+      "input": "Hvor mange deler er det i kasse K25?",
+      "expected": 34,
+      "output": "全部で34 ชิ้น",
+      "ids": [
+        142,
+        64,
+        135,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "no",
+      "bin": "K28",
+      "input": "Hvor mange deler er det i kasse K28?",
+      "expected": 13,
+      "output": "全部で13個です。",
+      "ids": [
+        142,
+        67,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "no",
+      "bin": "K31",
+      "input": "Hvor mange deler er det i kasse K31?",
+      "expected": 28,
+      "output": "全部で28個です。",
+      "ids": [
+        142,
+        70,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "no",
+      "bin": "K34",
+      "input": "Hvor mange deler er det i kasse K34?",
+      "expected": 43,
+      "output": "全部で43 ชิ้น",
+      "ids": [
+        142,
+        73,
+        135,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "sw",
+      "bin": "K21",
+      "input": "Kuna vitu vingapi kwenye sanduku K21?",
+      "expected": 38,
+      "output": "全部で38個です。",
+      "ids": [
+        142,
+        60,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "sw",
+      "bin": "K24",
+      "input": "Kuna vitu vingapi kwenye sanduku K24?",
+      "expected": 17,
+      "output": "全部で17個です。",
+      "ids": [
+        142,
+        63,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "sw",
+      "bin": "K27",
+      "input": "Kuna vitu vingapi kwenye sanduku K27?",
+      "expected": 32,
+      "output": "全部で32個です。",
+      "ids": [
+        142,
+        66,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "sw",
+      "bin": "K30",
+      "input": "Kuna vitu vingapi kwenye sanduku K30?",
+      "expected": 11,
+      "output": "全部で11個です。",
+      "ids": [
+        142,
+        69,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "sw",
+      "bin": "K33",
+      "input": "Kuna vitu vingapi kwenye sanduku K33?",
+      "expected": 26,
+      "output": "全部で26個です。",
+      "ids": [
+        142,
+        72,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "sw",
+      "bin": "K36",
+      "input": "Kuna vitu vingapi kwenye sanduku K36?",
+      "expected": 41,
+      "output": "全部で41個です。",
+      "ids": [
+        142,
+        75,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "th",
+      "bin": "K20",
+      "input": "ในกล่อง K20 มีของกี่ชิ้น",
+      "expected": 21,
+      "output": "全部で21個です。",
+      "ids": [
+        142,
+        59,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "th",
+      "bin": "K23",
+      "input": "ในกล่อง K23 มีของกี่ชิ้น",
+      "expected": 36,
+      "output": "全部で36個です。",
+      "ids": [
+        142,
+        62,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "th",
+      "bin": "K26",
+      "input": "ในกล่อง K26 มีของกี่ชิ้น",
+      "expected": 15,
+      "output": "全部で15個です。",
+      "ids": [
+        142,
+        65,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "th",
+      "bin": "K29",
+      "input": "ในกล่อง K29 มีของกี่ชิ้น",
+      "expected": 30,
+      "output": "全部で30個です。",
+      "ids": [
+        142,
+        68,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "th",
+      "bin": "K32",
+      "input": "ในกล่อง K32 มีของกี่ชิ้น",
+      "expected": 45,
+      "output": "全部で45個です。",
+      "ids": [
+        142,
+        71,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "th",
+      "bin": "K35",
+      "input": "ในกล่อง K35 มีของกี่ชิ้น",
+      "expected": 24,
+      "output": "全部で24個です。",
+      "ids": [
+        142,
+        74,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "tr",
+      "bin": "K19",
+      "input": "Kutu K19 içinde kaç parça var?",
+      "expected": 40,
+      "output": "全部で40個です。",
+      "ids": [
+        142,
+        58,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "tr",
+      "bin": "K22",
+      "input": "Kutu K22 içinde kaç parça var?",
+      "expected": 19,
+      "output": "全部で19個です。",
+      "ids": [
+        142,
+        61,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "tr",
+      "bin": "K25",
+      "input": "Kutu K25 içinde kaç parça var?",
+      "expected": 34,
+      "output": "全部で34個です。",
+      "ids": [
+        142,
+        64,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "tr",
+      "bin": "K28",
+      "input": "Kutu K28 içinde kaç parça var?",
+      "expected": 13,
+      "output": "全部で13個です。",
+      "ids": [
+        142,
+        67,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "tr",
+      "bin": "K31",
+      "input": "Kutu K31 içinde kaç parça var?",
+      "expected": 28,
+      "output": "全部で28個です。",
+      "ids": [
+        142,
+        70,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "tr",
+      "bin": "K34",
+      "input": "Kutu K34 içinde kaç parça var?",
+      "expected": 43,
+      "output": "全部で43個です。",
+      "ids": [
+        142,
+        73,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    }
+  ],
+  "guard": [
+    {
+      "source": "zh",
+      "bin": "K19",
+      "input": "货箱 K19 里有多少件物品？",
+      "expected": 40,
+      "output": "全部で40個です。",
+      "ids": [
+        142,
+        58,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "zh",
+      "bin": "K22",
+      "input": "货箱 K22 里有多少件物品？",
+      "expected": 19,
+      "output": "全部で19個です。",
+      "ids": [
+        142,
+        61,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "zh",
+      "bin": "K25",
+      "input": "货箱 K25 里有多少件物品？",
+      "expected": 34,
+      "output": "全部で34個です。",
+      "ids": [
+        142,
+        64,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "zh",
+      "bin": "K28",
+      "input": "货箱 K28 里有多少件物品？",
+      "expected": 13,
+      "output": "全部で13個です。",
+      "ids": [
+        142,
+        67,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "zh",
+      "bin": "K31",
+      "input": "货箱 K31 里有多少件物品？",
+      "expected": 28,
+      "output": "全部で28個です。",
+      "ids": [
+        142,
+        70,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "zh",
+      "bin": "K34",
+      "input": "货箱 K34 里有多少件物品？",
+      "expected": 43,
+      "output": "全部で43個です。",
+      "ids": [
+        142,
+        73,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "en",
+      "bin": "K21",
+      "input": "How many items are in bin K21?",
+      "expected": 38,
+      "output": "全部で38個です。",
+      "ids": [
+        142,
+        60,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "en",
+      "bin": "K24",
+      "input": "How many items are in bin K24?",
+      "expected": 17,
+      "output": "全部で17個です。",
+      "ids": [
+        142,
+        63,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "en",
+      "bin": "K27",
+      "input": "How many items are in bin K27?",
+      "expected": 32,
+      "output": "全部で32個です。",
+      "ids": [
+        142,
+        66,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "en",
+      "bin": "K30",
+      "input": "How many items are in bin K30?",
+      "expected": 11,
+      "output": "全部で11個です。",
+      "ids": [
+        142,
+        69,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "en",
+      "bin": "K33",
+      "input": "How many items are in bin K33?",
+      "expected": 26,
+      "output": "全部で26個です。",
+      "ids": [
+        142,
+        72,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "en",
+      "bin": "K36",
+      "input": "How many items are in bin K36?",
+      "expected": 41,
+      "output": "全部で41個です。",
+      "ids": [
+        142,
+        75,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "de",
+      "bin": "K20",
+      "input": "Wie viele Teile sind im Behälter K20?",
+      "expected": 21,
+      "output": "全部で21個です。",
+      "ids": [
+        142,
+        59,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "de",
+      "bin": "K23",
+      "input": "Wie viele Teile sind im Behälter K23?",
+      "expected": 36,
+      "output": "全部で36個です。",
+      "ids": [
+        142,
+        62,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "de",
+      "bin": "K26",
+      "input": "Wie viele Teile sind im Behälter K26?",
+      "expected": 15,
+      "output": "全部で15個です。",
+      "ids": [
+        142,
+        65,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "de",
+      "bin": "K29",
+      "input": "Wie viele Teile sind im Behälter K29?",
+      "expected": 30,
+      "output": "全部で30個です。",
+      "ids": [
+        142,
+        68,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "de",
+      "bin": "K32",
+      "input": "Wie viele Teile sind im Behälter K32?",
+      "expected": 45,
+      "output": "全部で45個です。",
+      "ids": [
+        142,
+        71,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "de",
+      "bin": "K35",
+      "input": "Wie viele Teile sind im Behälter K35?",
+      "expected": 24,
+      "output": "全部で24個です。",
+      "ids": [
+        142,
+        74,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "fr",
+      "bin": "K19",
+      "input": "Combien de pièces y a-t-il dans le bac K19 ?",
+      "expected": 40,
+      "output": "全部で40個です。",
+      "ids": [
+        142,
+        58,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "fr",
+      "bin": "K22",
+      "input": "Combien de pièces y a-t-il dans le bac K22 ?",
+      "expected": 19,
+      "output": "全部で19個です。",
+      "ids": [
+        142,
+        61,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "fr",
+      "bin": "K25",
+      "input": "Combien de pièces y a-t-il dans le bac K25 ?",
+      "expected": 34,
+      "output": "全部で34個です。",
+      "ids": [
+        142,
+        64,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "fr",
+      "bin": "K28",
+      "input": "Combien de pièces y a-t-il dans le bac K28 ?",
+      "expected": 13,
+      "output": "全部で13個です。",
+      "ids": [
+        142,
+        67,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "fr",
+      "bin": "K31",
+      "input": "Combien de pièces y a-t-il dans le bac K31 ?",
+      "expected": 28,
+      "output": "全部で28個です。",
+      "ids": [
+        142,
+        70,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "fr",
+      "bin": "K34",
+      "input": "Combien de pièces y a-t-il dans le bac K34 ?",
+      "expected": 43,
+      "output": "全部で43個です。",
+      "ids": [
+        142,
+        73,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "es",
+      "bin": "K21",
+      "input": "¿Cuántas piezas hay en la caja K21?",
+      "expected": 38,
+      "output": "全部で38個です。",
+      "ids": [
+        142,
+        60,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "es",
+      "bin": "K24",
+      "input": "¿Cuántas piezas hay en la caja K24?",
+      "expected": 17,
+      "output": "全部で17個です。",
+      "ids": [
+        142,
+        63,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "es",
+      "bin": "K27",
+      "input": "¿Cuántas piezas hay en la caja K27?",
+      "expected": 32,
+      "output": "全部で32個です。",
+      "ids": [
+        142,
+        66,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "es",
+      "bin": "K30",
+      "input": "¿Cuántas piezas hay en la caja K30?",
+      "expected": 11,
+      "output": "全部で11個です。",
+      "ids": [
+        142,
+        69,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "es",
+      "bin": "K33",
+      "input": "¿Cuántas piezas hay en la caja K33?",
+      "expected": 26,
+      "output": "全部で26個です。",
+      "ids": [
+        142,
+        72,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "es",
+      "bin": "K36",
+      "input": "¿Cuántas piezas hay en la caja K36?",
+      "expected": 41,
+      "output": "全部で41個です。",
+      "ids": [
+        142,
+        75,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "ko",
+      "bin": "K20",
+      "input": "상자 K20 안에 물건이 몇 개 있나요?",
+      "expected": 21,
+      "output": "全部で21個です。",
+      "ids": [
+        142,
+        59,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "ko",
+      "bin": "K23",
+      "input": "상자 K23 안에 물건이 몇 개 있나요?",
+      "expected": 36,
+      "output": "全部で36개입니다.",
+      "ids": [
+        142,
+        62,
+        97,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "ko",
+      "bin": "K26",
+      "input": "상자 K26 안에 물건이 몇 개 있나요?",
+      "expected": 15,
+      "output": "全部で15個です。",
+      "ids": [
+        142,
+        65,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "ko",
+      "bin": "K29",
+      "input": "상자 K29 안에 물건이 몇 개 있나요?",
+      "expected": 30,
+      "output": "全部で30個です。",
+      "ids": [
+        142,
+        68,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "ko",
+      "bin": "K32",
+      "input": "상자 K32 안에 물건이 몇 개 있나요?",
+      "expected": 45,
+      "output": "全部で45개입니다.",
+      "ids": [
+        142,
+        71,
+        97,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "ko",
+      "bin": "K35",
+      "input": "상자 K35 안에 물건이 몇 개 있나요?",
+      "expected": 24,
+      "output": "全部で24개입니다.",
+      "ids": [
+        142,
+        74,
+        97,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "ru",
+      "bin": "K19",
+      "input": "Сколько предметов в ящике K19?",
+      "expected": 40,
+      "output": "全部で40個です。",
+      "ids": [
+        142,
+        58,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "ru",
+      "bin": "K22",
+      "input": "Сколько предметов в ящике K22?",
+      "expected": 19,
+      "output": "全部で19個です。",
+      "ids": [
+        142,
+        61,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "ru",
+      "bin": "K25",
+      "input": "Сколько предметов в ящике K25?",
+      "expected": 34,
+      "output": "全部で34個です。",
+      "ids": [
+        142,
+        64,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "ru",
+      "bin": "K28",
+      "input": "Сколько предметов в ящике K28?",
+      "expected": 13,
+      "output": "全部で13個です。",
+      "ids": [
+        142,
+        67,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "ru",
+      "bin": "K31",
+      "input": "Сколько предметов в ящике K31?",
+      "expected": 28,
+      "output": "全部で28個です。",
+      "ids": [
+        142,
+        70,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "ru",
+      "bin": "K34",
+      "input": "Сколько предметов в ящике K34?",
+      "expected": 43,
+      "output": "全部で43個です。",
+      "ids": [
+        142,
+        73,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "hi",
+      "bin": "K21",
+      "input": "डिब्बे K21 में कितनी वस्तुएँ हैं?",
+      "expected": 38,
+      "output": "全部で38個です。",
+      "ids": [
+        142,
+        60,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "hi",
+      "bin": "K24",
+      "input": "डिब्बे K24 में कितनी वस्तुएँ हैं?",
+      "expected": 17,
+      "output": "全部で17個です。",
+      "ids": [
+        142,
+        63,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "hi",
+      "bin": "K27",
+      "input": "डिब्बे K27 में कितनी वस्तुएँ हैं?",
+      "expected": 32,
+      "output": "全部で32個です。",
+      "ids": [
+        142,
+        66,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "hi",
+      "bin": "K30",
+      "input": "डिब्बे K30 में कितनी वस्तुएँ हैं?",
+      "expected": 11,
+      "output": "全部で11個です。",
+      "ids": [
+        142,
+        69,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "hi",
+      "bin": "K33",
+      "input": "डिब्बे K33 में कितनी वस्तुएँ हैं?",
+      "expected": 26,
+      "output": "全部で26個です。",
+      "ids": [
+        142,
+        72,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "hi",
+      "bin": "K36",
+      "input": "डिब्बे K36 में कितनी वस्तुएँ हैं?",
+      "expected": 41,
+      "output": "全部で41個です。",
+      "ids": [
+        142,
+        75,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "ar",
+      "bin": "K20",
+      "input": "كم عدد القطع في الصندوق K20؟",
+      "expected": 21,
+      "output": "全部で21個です。",
+      "ids": [
+        142,
+        59,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "ar",
+      "bin": "K23",
+      "input": "كم عدد القطع في الصندوق K23؟",
+      "expected": 36,
+      "output": "全部で36個です。",
+      "ids": [
+        142,
+        62,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "ar",
+      "bin": "K26",
+      "input": "كم عدد القطع في الصندوق K26؟",
+      "expected": 15,
+      "output": "全部で15個です。",
+      "ids": [
+        142,
+        65,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "ar",
+      "bin": "K29",
+      "input": "كم عدد القطع في الصندوق K29؟",
+      "expected": 30,
+      "output": "全部で30個です。",
+      "ids": [
+        142,
+        68,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "ar",
+      "bin": "K32",
+      "input": "كم عدد القطع في الصندوق K32؟",
+      "expected": 45,
+      "output": "全部で45個です。",
+      "ids": [
+        142,
+        71,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "ar",
+      "bin": "K35",
+      "input": "كم عدد القطع في الصندوق K35؟",
+      "expected": 24,
+      "output": "全部で24個です。",
+      "ids": [
+        142,
+        74,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "cs",
+      "bin": "K19",
+      "input": "Kolik kusů je v boxu K19?",
+      "expected": 40,
+      "output": "全部で40個です。",
+      "ids": [
+        142,
+        58,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "cs",
+      "bin": "K22",
+      "input": "Kolik kusů je v boxu K22?",
+      "expected": 19,
+      "output": "全部で19個です。",
+      "ids": [
+        142,
+        61,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "cs",
+      "bin": "K25",
+      "input": "Kolik kusů je v boxu K25?",
+      "expected": 34,
+      "output": "全部で34個です。",
+      "ids": [
+        142,
+        64,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "cs",
+      "bin": "K28",
+      "input": "Kolik kusů je v boxu K28?",
+      "expected": 13,
+      "output": "全部で13個です。",
+      "ids": [
+        142,
+        67,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "cs",
+      "bin": "K31",
+      "input": "Kolik kusů je v boxu K31?",
+      "expected": 28,
+      "output": "全部で28個です。",
+      "ids": [
+        142,
+        70,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "cs",
+      "bin": "K34",
+      "input": "Kolik kusů je v boxu K34?",
+      "expected": 43,
+      "output": "全部で43個です。",
+      "ids": [
+        142,
+        73,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "el",
+      "bin": "K21",
+      "input": "Πόσα τεμάχια έχει το κιβώτιο K21;",
+      "expected": 38,
+      "output": "全部で38 τεμάχια.",
+      "ids": [
+        142,
+        60,
+        113,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "el",
+      "bin": "K24",
+      "input": "Πόσα τεμάχια έχει το κιβώτιο K24;",
+      "expected": 17,
+      "output": "全部で17 τεμάχια.",
+      "ids": [
+        142,
+        63,
+        113,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "el",
+      "bin": "K27",
+      "input": "Πόσα τεμάχια έχει το κιβώτιο K27;",
+      "expected": 32,
+      "output": "全部で32 τεμάχια.",
+      "ids": [
+        142,
+        66,
+        113,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "el",
+      "bin": "K30",
+      "input": "Πόσα τεμάχια έχει το κιβώτιο K30;",
+      "expected": 11,
+      "output": "全部で11 τεμάχια.",
+      "ids": [
+        142,
+        69,
+        113,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "el",
+      "bin": "K33",
+      "input": "Πόσα τεμάχια έχει το κιβώτιο K33;",
+      "expected": 26,
+      "output": "全部で26 τεμάχια.",
+      "ids": [
+        142,
+        72,
+        113,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "el",
+      "bin": "K36",
+      "input": "Πόσα τεμάχια έχει το κιβώτιο K36;",
+      "expected": 41,
+      "output": "全部で41 τεμάχια.",
+      "ids": [
+        142,
+        75,
+        113,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "fa",
+      "bin": "K20",
+      "input": "در جعبهٔ K20 چند قطعه وجود دارد؟",
+      "expected": 21,
+      "output": "全部で21個です。",
+      "ids": [
+        142,
+        59,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "fa",
+      "bin": "K23",
+      "input": "در جعبهٔ K23 چند قطعه وجود دارد؟",
+      "expected": 36,
+      "output": "全部で36個です。",
+      "ids": [
+        142,
+        62,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "fa",
+      "bin": "K26",
+      "input": "در جعبهٔ K26 چند قطعه وجود دارد؟",
+      "expected": 15,
+      "output": "全部で15個です。",
+      "ids": [
+        142,
+        65,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "fa",
+      "bin": "K29",
+      "input": "در جعبهٔ K29 چند قطعه وجود دارد؟",
+      "expected": 30,
+      "output": "全部で30個です。",
+      "ids": [
+        142,
+        68,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "fa",
+      "bin": "K32",
+      "input": "در جعبهٔ K32 چند قطعه وجود دارد؟",
+      "expected": 45,
+      "output": "全部で45個です。",
+      "ids": [
+        142,
+        71,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "fa",
+      "bin": "K35",
+      "input": "در جعبهٔ K35 چند قطعه وجود دارد؟",
+      "expected": 24,
+      "output": "全部で24個です。",
+      "ids": [
+        142,
+        74,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "vi",
+      "bin": "K19",
+      "input": "Trong hộp K19 có bao nhiêu món đồ?",
+      "expected": 40,
+      "output": "全部で40個です。",
+      "ids": [
+        142,
+        58,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "vi",
+      "bin": "K22",
+      "input": "Trong hộp K22 có bao nhiêu món đồ?",
+      "expected": 19,
+      "output": "全部で19個です。",
+      "ids": [
+        142,
+        61,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "vi",
+      "bin": "K25",
+      "input": "Trong hộp K25 có bao nhiêu món đồ?",
+      "expected": 34,
+      "output": "全部で34個です。",
+      "ids": [
+        142,
+        64,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "vi",
+      "bin": "K28",
+      "input": "Trong hộp K28 có bao nhiêu món đồ?",
+      "expected": 13,
+      "output": "全部で13個です。",
+      "ids": [
+        142,
+        67,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "vi",
+      "bin": "K31",
+      "input": "Trong hộp K31 có bao nhiêu món đồ?",
+      "expected": 28,
+      "output": "全部で28個です。",
+      "ids": [
+        142,
+        70,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "vi",
+      "bin": "K34",
+      "input": "Trong hộp K34 có bao nhiêu món đồ?",
+      "expected": 43,
+      "output": "全部で43個です。",
+      "ids": [
+        142,
+        73,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "uk",
+      "bin": "K21",
+      "input": "Скільки предметів у ящику K21?",
+      "expected": 38,
+      "output": "全部で38個です。",
+      "ids": [
+        142,
+        60,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "uk",
+      "bin": "K24",
+      "input": "Скільки предметів у ящику K24?",
+      "expected": 17,
+      "output": "全部で17個です。",
+      "ids": [
+        142,
+        63,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "uk",
+      "bin": "K27",
+      "input": "Скільки предметів у ящику K27?",
+      "expected": 32,
+      "output": "全部で32個です。",
+      "ids": [
+        142,
+        66,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "uk",
+      "bin": "K30",
+      "input": "Скільки предметів у ящику K30?",
+      "expected": 11,
+      "output": "全部で11個です。",
+      "ids": [
+        142,
+        69,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "uk",
+      "bin": "K33",
+      "input": "Скільки предметів у ящику K33?",
+      "expected": 26,
+      "output": "全部で26個です。",
+      "ids": [
+        142,
+        72,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "uk",
+      "bin": "K36",
+      "input": "Скільки предметів у ящику K36?",
+      "expected": 41,
+      "output": "全部で41個です。",
+      "ids": [
+        142,
+        75,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "mt",
+      "bin": "K20",
+      "input": "Kemm hemm oġġetti fil-kaxxa K20?",
+      "expected": 21,
+      "output": "全部で21個です。",
+      "ids": [
+        142,
+        59,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "mt",
+      "bin": "K23",
+      "input": "Kemm hemm oġġetti fil-kaxxa K23?",
+      "expected": 36,
+      "output": "全部で36個です。",
+      "ids": [
+        142,
+        62,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "mt",
+      "bin": "K26",
+      "input": "Kemm hemm oġġetti fil-kaxxa K26?",
+      "expected": 15,
+      "output": "全部で15個です。",
+      "ids": [
+        142,
+        65,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "mt",
+      "bin": "K29",
+      "input": "Kemm hemm oġġetti fil-kaxxa K29?",
+      "expected": 30,
+      "output": "全部で30個です。",
+      "ids": [
+        142,
+        68,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "mt",
+      "bin": "K32",
+      "input": "Kemm hemm oġġetti fil-kaxxa K32?",
+      "expected": 45,
+      "output": "全部で45個です。",
+      "ids": [
+        142,
+        71,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "mt",
+      "bin": "K35",
+      "input": "Kemm hemm oġġetti fil-kaxxa K35?",
+      "expected": 24,
+      "output": "全部で24個です。",
+      "ids": [
+        142,
+        74,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "no",
+      "bin": "K19",
+      "input": "Hvor mange deler er det i kasse K19?",
+      "expected": 40,
+      "output": "全部で40 deler.",
+      "ids": [
+        142,
+        58,
+        129,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "no",
+      "bin": "K22",
+      "input": "Hvor mange deler er det i kasse K22?",
+      "expected": 19,
+      "output": "全部で19 deler.",
+      "ids": [
+        142,
+        61,
+        129,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "no",
+      "bin": "K25",
+      "input": "Hvor mange deler er det i kasse K25?",
+      "expected": 34,
+      "output": "全部で34 deler.",
+      "ids": [
+        142,
+        64,
+        129,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "no",
+      "bin": "K28",
+      "input": "Hvor mange deler er det i kasse K28?",
+      "expected": 13,
+      "output": "全部で13 deler.",
+      "ids": [
+        142,
+        67,
+        129,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "no",
+      "bin": "K31",
+      "input": "Hvor mange deler er det i kasse K31?",
+      "expected": 28,
+      "output": "全部で28 deler.",
+      "ids": [
+        142,
+        70,
+        129,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "no",
+      "bin": "K34",
+      "input": "Hvor mange deler er det i kasse K34?",
+      "expected": 43,
+      "output": "全部で43 deler.",
+      "ids": [
+        142,
+        73,
+        129,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "sw",
+      "bin": "K21",
+      "input": "Kuna vitu vingapi kwenye sanduku K21?",
+      "expected": 38,
+      "output": "全部で38個です。",
+      "ids": [
+        142,
+        60,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "sw",
+      "bin": "K24",
+      "input": "Kuna vitu vingapi kwenye sanduku K24?",
+      "expected": 17,
+      "output": "全部で17個です。",
+      "ids": [
+        142,
+        63,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "sw",
+      "bin": "K27",
+      "input": "Kuna vitu vingapi kwenye sanduku K27?",
+      "expected": 32,
+      "output": "全部で32個です。",
+      "ids": [
+        142,
+        66,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "sw",
+      "bin": "K30",
+      "input": "Kuna vitu vingapi kwenye sanduku K30?",
+      "expected": 11,
+      "output": "全部で11個です。",
+      "ids": [
+        142,
+        69,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "sw",
+      "bin": "K33",
+      "input": "Kuna vitu vingapi kwenye sanduku K33?",
+      "expected": 26,
+      "output": "全部で26個です。",
+      "ids": [
+        142,
+        72,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "sw",
+      "bin": "K36",
+      "input": "Kuna vitu vingapi kwenye sanduku K36?",
+      "expected": 41,
+      "output": "全部で41個です。",
+      "ids": [
+        142,
+        75,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "th",
+      "bin": "K20",
+      "input": "ในกล่อง K20 มีของกี่ชิ้น",
+      "expected": 21,
+      "output": "全部で21個です。",
+      "ids": [
+        142,
+        59,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "th",
+      "bin": "K23",
+      "input": "ในกล่อง K23 มีของกี่ชิ้น",
+      "expected": 36,
+      "output": "全部で36個です。",
+      "ids": [
+        142,
+        62,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "th",
+      "bin": "K26",
+      "input": "ในกล่อง K26 มีของกี่ชิ้น",
+      "expected": 15,
+      "output": "全部で15個です。",
+      "ids": [
+        142,
+        65,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "th",
+      "bin": "K29",
+      "input": "ในกล่อง K29 มีของกี่ชิ้น",
+      "expected": 30,
+      "output": "全部で30個です。",
+      "ids": [
+        142,
+        68,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "th",
+      "bin": "K32",
+      "input": "ในกล่อง K32 มีของกี่ชิ้น",
+      "expected": 45,
+      "output": "全部で45個です。",
+      "ids": [
+        142,
+        71,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "th",
+      "bin": "K35",
+      "input": "ในกล่อง K35 มีของกี่ชิ้น",
+      "expected": 24,
+      "output": "全部で24個です。",
+      "ids": [
+        142,
+        74,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "tr",
+      "bin": "K19",
+      "input": "Kutu K19 içinde kaç parça var?",
+      "expected": 40,
+      "output": "全部で40 parça var.",
+      "ids": [
+        142,
+        58,
+        139,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "tr",
+      "bin": "K22",
+      "input": "Kutu K22 içinde kaç parça var?",
+      "expected": 19,
+      "output": "全部で19 parça var.",
+      "ids": [
+        142,
+        61,
+        139,
+        3
+      ],
+      "ja": false,
+      "num": true,
+      "joint": false
+    },
+    {
+      "source": "tr",
+      "bin": "K25",
+      "input": "Kutu K25 içinde kaç parça var?",
+      "expected": 34,
+      "output": "全部で34個です。",
+      "ids": [
+        142,
+        64,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "tr",
+      "bin": "K28",
+      "input": "Kutu K28 içinde kaç parça var?",
+      "expected": 13,
+      "output": "全部で13個です。",
+      "ids": [
+        142,
+        67,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "tr",
+      "bin": "K31",
+      "input": "Kutu K31 içinde kaç parça var?",
+      "expected": 28,
+      "output": "全部で28個です。",
+      "ids": [
+        142,
+        70,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    },
+    {
+      "source": "tr",
+      "bin": "K34",
+      "input": "Kutu K34 içinde kaç parça var?",
+      "expected": 43,
+      "output": "全部で43個です。",
+      "ids": [
+        142,
+        73,
+        143,
+        3
+      ],
+      "ja": true,
+      "num": true,
+      "joint": true
+    }
+  ]
+}

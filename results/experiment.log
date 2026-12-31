@@ -1,0 +1,5 @@
+dev {'fixed': {'method': 'fixed', 'layer': 1, 'gain': 0.75, 'n': 57, 'ja': 56, 'num': 56, 'joint': 56}, 'gate': {'method': 'gate', 'layer': 1, 'gain': 1.5, 'n': 57, 'ja': 57, 'num': 57, 'joint': 57}, 'guard': {'method': 'guard', 'layer': 2, 'gain': 1.5, 'n': 57, 'ja': 51, 'num': 57, 'joint': 51}} selected {'method': 'gate', 'layer': 1, 'gain': 1.5, 'n': 57, 'ja': 57, 'num': 57, 'joint': 57}
+test {'method': 'native', 'layer': 1, 'gain': 0, 'n': 114, 'ja': 0, 'num': 114, 'joint': 0}
+test {'method': 'fixed', 'layer': 1, 'gain': 0.75, 'n': 114, 'ja': 112, 'num': 112, 'joint': 112}
+test {'method': 'gate', 'layer': 1, 'gain': 1.5, 'n': 114, 'ja': 111, 'num': 114, 'joint': 111}
+test {'method': 'guard', 'layer': 2, 'gain': 1.5, 'n': 114, 'ja': 97, 'num': 114, 'joint': 97}
